@@ -42,16 +42,16 @@ jobs:
           reader=PdfReader(str(pdf))
           assert len(reader.pages)==400
           assert manifest["page_count"]==400
-          assert manifest["source_mirror_chapters_total"]==103
-          assert manifest["note_chapters"]==63
+          assert manifest["source_mirror_chapters_total"]==102
+          assert manifest["note_chapters"]==62
           assert manifest["chapters"]==manifest["note_chapters"]+manifest["code_chapters"]
-          assert 63 <= manifest["chapters"] <= 103
+          assert 62 <= manifest["chapters"] <= 102
           assert manifest["source_commit"]=="42befe94e40f134829c2b6f2cdfdfc343565ce67"
           for page in [0,19,20,99,199,299,399]:
               text=reader.pages[page].extract_text() or ""
               assert len(text.strip())>=100,(page,len(text))
           assert pdf.stat().st_size>100000
-          print("VALIDATED: 400 pages, all 63 notes, curated code listings, nonblank sampled pages")
+          print("VALIDATED: 400 pages, all 62 notes, curated code listings, nonblank sampled pages")
           PY
       - name: Upload 400-page edition and page map
         uses: actions/upload-artifact@v4

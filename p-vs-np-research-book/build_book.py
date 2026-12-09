@@ -253,8 +253,7 @@ def choose_layout(entries, f):
     rank={name:i for i,name in enumerate(priority)}
     scripts.sort(key=lambda item:(rank.get(item[1].name,100),item[1].name))
     candidates = [(9.3,11.2,52),(9.0,10.9,55),
-                  (8.7,10.55,57),(8.4,10.15,60),
-                  (8.1,9.85,62),(7.8,9.55,64)]
+                  (8.7,10.55,57),(8.4,10.15,60)]
     # First maximize *substantive* code included at reasonable size, then
     # choose the largest font for that number of full listings.
     all_files=notes+scripts
