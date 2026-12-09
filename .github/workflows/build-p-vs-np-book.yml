@@ -1,0 +1,73 @@
+name: Build the 400-page P vs NP research book
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'p-vs-np-research-book/**'
+      - '.github/workflows/build-p-vs-np-book.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Generate and verify 400 pages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out books repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF dependencies
+        run: python -m pip install --upgrade pip reportlab pypdf
+      - name: Compile the critical edition
+        run: |
+          python -m compileall -q p-vs-np-research-book/build_book.py
+          python p-vs-np-research-book/build_book.py
+      - name: Verify page count, content and source manifest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from pypdf import PdfReader
+          folder=Path("p-vs-np-research-book")
+          pdf=folder/"The_Boundary_of_a_Proof_400_Pages.pdf"
+          manifest=json.loads((folder/"edition-manifest.json").read_text())
+          reader=PdfReader(str(pdf))
+          assert len(reader.pages)==400
+          assert manifest["page_count"]==400
+          assert manifest["chapters"]==103
+          assert manifest["source_commit"]=="42befe94e40f134829c2b6f2cdfdfc343565ce67"
+          for page in [0,19,20,99,199,299,399]:
+              text=reader.pages[page].extract_text() or ""
+              assert len(text.strip())>=100,(page,len(text))
+          assert pdf.stat().st_size>100000
+          print("VALIDATED: 400 pages, 103 source chapters, nonblank sampled pages")
+          PY
+      - name: Upload 400-page edition and page map
+        uses: actions/upload-artifact@v4
+        with:
+          name: the-boundary-of-a-proof-400-pages
+          path: |
+            p-vs-np-research-book/The_Boundary_of_a_Proof_400_Pages.pdf
+            p-vs-np-research-book/edition-manifest.json
+          if-no-files-found: error
+      - name: Publish generated PDF in books repository
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add p-vs-np-research-book/The_Boundary_of_a_Proof_400_Pages.pdf
+          git add p-vs-np-research-book/edition-manifest.json
+          if git diff --cached --quiet; then
+            echo "No changes in generated book."
+          else
+            git commit -m "Publish reproducible 400-page P versus NP research edition"
+            git push origin HEAD:main
+          fi
