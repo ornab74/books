@@ -402,7 +402,7 @@ def contents(c, f, entries, slots):
         fitting(c,"CONTENTS  "+str(index+1)+" / 4",
                 f["BodyBold"],19,TEXT_WIDTH,LEFT,574+SHIFT,INK)
         y=545+SHIFT
-        for row in map_entries[index*26:(index+1)*26]:
+        for row in map_entries[(index*len(map_entries))//4:((index+1)*len(map_entries))//4]:
             title=row["title"]
             while pdfmetrics.stringWidth(title,f["Sans"],7.9)>TEXT_WIDTH-51 and len(title)>15:
                 title=title[:-2]
