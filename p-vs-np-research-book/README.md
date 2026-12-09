@@ -21,14 +21,16 @@ finite verifiers, and the remaining open proof obligations.
 
 The PDF is a **critical archival/source edition**: 20 authored front-matter
 pages introduce the problem, mathematical methods, proof obligations and
-research conclusions; the remaining 380 pages preserve the substantive source
-notes and Python implementations, with soft wrapping for a 6-by-9-inch print
+research conclusions; the remaining 380 pages preserve all substantive source
+notes and a maximal curated set of complete Python verifier listings, with soft wrapping for a 6-by-9-inch print
 layout. It is a scholarly compendium and reproducible technical reader, not a
 claim that 400 pages of wholly new prose were written from scratch.
 
 A 400-page count is checked programmatically, and the builder refuses to
 truncate source text to meet that count. If a source snapshot does not fit
-legibly at the defined type scales, the build fails. Original source file
+legibly at the defined type scales, the build fails. The complete Python code collection, including listings not printed in the
+PDF, is published in source/tools/. The manifest names any omitted code
+listings; they are not omitted from the GitHub source archive. Original source file
 bytes are retained unmodified under `source/`; the printed edition adds
 pagination and line wrapping, not silent mathematical corrections.
 

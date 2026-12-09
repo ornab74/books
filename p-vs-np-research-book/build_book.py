@@ -231,31 +231,64 @@ def wrap_source(content, maxchars):
 
 
 def choose_layout(entries, f):
-    files = [(part, p, p.read_text(encoding="utf-8")) for part,p in entries]
-    # Prefer the largest comfortably printable type with sufficient space for
-    # every unabridged note and script in 380 continuously numbered folios.
-    candidates = [(9.3, 11.2, 40), (9.0, 10.9, 42),
-                  (8.7, 10.55, 44), (8.4, 10.15, 46),
-                  (8.1, 9.85, 48), (7.8, 9.55, 49)]
-    for font_size, leading, maxlines in candidates:
-        maxchars = int((TEXT_WIDTH-2) / pdfmetrics.stringWidth("M",f["Mono"],font_size))
-        rendered = [wrap_source(content,maxchars) for _,_,content in files]
-        minimum = [max(1,math.ceil(len(lines)/maxlines)) for lines in rendered]
-        if sum(minimum) > BODY:
-            continue
-        slots = minimum[:]
-        # Equalize line density while never manufacturing an empty content page.
-        while sum(slots) < BODY:
-            eligible = [i for i, lines in enumerate(rendered)
-                        if len(lines) >= (slots[i]+1)*10]
-            if not eligible:
-                raise ValueError("Insufficient source text for substantive 400-page edition")
-            i = max(eligible, key=lambda j: (len(rendered[j])/slots[j],len(rendered[j])))
-            slots[i] += 1
-        assert sum(slots) == BODY
-        assert all(math.ceil(len(rendered[i])/slots[i]) <= maxlines for i in range(len(slots)))
-        return files, rendered, slots, font_size, leading, maxlines, maxchars
-    raise ValueError("The unabridged source does not fit in 400 legible folios; adjust layout")
+    # Every research note is printed without omission. The full source/tools/
+    # directory is mirrored unchanged; code listings are included in the PDF
+    # in a curated maximal prefix that fits in the 380 body folios.
+    notes = [(part,p,p.read_text(encoding="utf-8"))
+             for part,p in entries if p.suffix==".md"]
+    scripts = [(part,p,p.read_text(encoding="utf-8"))
+               for part,p in entries if p.suffix==".py"]
+    priority = [
+        "run_verifiers.py", "verify_layered_pinning.py",
+        "verify_robust_clo.py", "verify_guard_clo.py",
+        "verify_kw_reachability.py", "verify_zero_defect_scan.py",
+        "verify_matching_prefix_reach.py", "verify_distributional_monotone_bound.py",
+        "verify_positive_profile_normal_form.py", "verify_positive_profile_mass.py",
+        "verify_oracle_certificate_load.py", "verify_oracle_fixing.py",
+        "verify_oracle_closure.py", "verify_oracle_cleanup.py",
+        "verify_rectangle_vertex_cover.py", "verify_guard_cover.py",
+        "verify_one_sided_symmetry.py", "verify_orbitwise_symmetry.py",
+    ]
+    rank={name:i for i,name in enumerate(priority)}
+    scripts.sort(key=lambda item:(rank.get(item[1].name,100),item[1].name))
+    candidates = [(8.7,10.55,44),(8.4,10.15,46),
+                  (8.1,9.85,48),(7.8,9.55,49)]
+    # First maximize *substantive* code included at reasonable size, then
+    # choose the largest font for that number of full listings.
+    all_files=notes+scripts
+    prepared=[]
+    for font_size,leading,maxlines in candidates:
+        maxchars=int((TEXT_WIDTH-2)/pdfmetrics.stringWidth("M",f["Mono"],font_size))
+        rendered=[wrap_source(content,maxchars) for _,_,content in all_files]
+        mins=[max(1,math.ceil(len(lines)/maxlines)) for lines in rendered]
+        prepared.append((font_size,leading,maxlines,maxchars,rendered,mins))
+        print(f"Layout preview: font={font_size}pt; all-source minimum pages={sum(mins)}",flush=True)
+    choice=None
+    for ncode in range(len(scripts),-1,-1):
+        count=len(notes)+ncode
+        for font_size,leading,maxlines,maxchars,rendered,mins in prepared:
+            if sum(mins[:count])<=BODY:
+                choice=(ncode,font_size,leading,maxlines,maxchars,
+                        rendered[:count],mins[:count])
+                break
+        if choice is not None:
+            break
+    if choice is None:
+        raise ValueError("Even the unabridged mathematical notes exceed the 400-page edition")
+    ncode,font_size,leading,maxlines,maxchars,rendered,slots=choice
+    files=all_files[:len(notes)+ncode]
+    while sum(slots)<BODY:
+        eligible=[i for i,lines in enumerate(rendered)
+                  if len(lines)>=(slots[i]+1)*10]
+        if not eligible:
+            raise ValueError("Not enough substantive content to fill 400 pages")
+        i=max(eligible,key=lambda j:(len(rendered[j])/slots[j],len(rendered[j])))
+        slots[i]+=1
+    assert sum(slots)==BODY
+    assert all(math.ceil(len(rendered[i])/slots[i])<=maxlines for i in range(len(slots)))
+    print(f"Layout selection: {len(notes)} complete notes, {ncode}/{len(scripts)} full code listings, "
+          f"font={font_size}, minimum pages={sum(choice[6])}",flush=True)
+    return files,rendered,slots,font_size,leading,maxlines,maxchars
 
 
 def base_page(c, number, label, f, dark=False):
@@ -445,7 +478,7 @@ def build(output,manifest):
     c.setAuthor("Research archive: ornab74/p-vs-np; critical edition")
     c.setSubject("400-page annotated source reader; P versus NP remains unsolved")
     intro(c,f)
-    mapped=contents(c,f,entries,slots)
+    mapped=contents(c,f,[(part,p) for part,p,_ in files],slots)
     for row, lines in zip(mapped,rendered):
         chapter(c,f,row,lines,row["first_page"],row["pages"],fs,lead)
     c.save()
@@ -465,8 +498,10 @@ def build(output,manifest):
         "page_count":PAGES,
         "front_pages":FRONT,
         "body_pages":BODY,
-        "note_chapters":sum(p.suffix==".md" for _,p in entries),
-        "code_chapters":sum(p.suffix==".py" for _,p in entries),
+        "note_chapters":sum(p.suffix==".md" for _,p,_ in files),
+        "code_chapters":sum(p.suffix==".py" for _,p,_ in files),
+        "source_mirror_chapters_total":len(entries),
+        "full_code_listings_excluded_from_pdf":[str(p.relative_to(SOURCE)) for part,p in entries if p.suffix==".py" and p not in {q for _,q,_ in files}],
         "chapters":len(mapped),
         "body_font_pt":fs,
         "body_line_leading_pt":lead,
