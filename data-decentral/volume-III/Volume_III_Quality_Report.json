@@ -1,0 +1,13 @@
+{
+  "pdf_pages": 446,
+  "interior_pages": 445,
+  "contents_links_verified": 43,
+  "unique_source_notes": 61,
+  "all_figure_captions_share_image_page": true,
+  "figures_checked": 9,
+  "edge_overflows": [],
+  "unsupported_or_unresolved_glyph_pages": [],
+  "math_delimiter_groups_in_correct_order": 488,
+  "visual_review": "All 444 first-pass interior pages reviewed in contact sheets, with 62 selected full-size inspections. Targeted repairs verified in the 445-page interior: delimiters, retained-data notation, Shapley formulas, target formulas, compact tables, ledger, and kernel diagram. Final contents and closing page inspected separately.",
+  "final_pdf_sha256": "f6e08777165da48cd168f7a7181a24a5a0211017141011a096521c62034c9cb2"
+}

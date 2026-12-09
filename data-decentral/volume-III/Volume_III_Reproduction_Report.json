@@ -1,0 +1,50 @@
+{
+  "manifest_files_verified": 97,
+  "all_eight_studies_match": true,
+  "csv_files_match": 19,
+  "kernel_demonstration_matches": true,
+  "independent_audits_match": {
+    "research/laboratory/results.json": true,
+    "research/evidence_models_audit.json": true,
+    "research/policy_world_audit_results.json": true,
+    "research/shared_systems_audit.json": true
+  },
+  "tested_scientific_inputs_sha256": {
+    "build/run_laboratory.py": "dba05db4c2c9fc4e4d8c7fe4eca402c927dc2cbcd173270013ca0d61a9c774f3",
+    "reference/kernel.py": "537d196d7e7c549bac3a99926aa2383928c9784b912fc0b185203ec97a2e8d36",
+    "research/evidence_models_audit.py": "94cfcd3f38ec34d30b9ba79a924af91ec797e6329e59706ab3b100a3f30b40a6",
+    "research/policy_world_audit.py": "eb82c0b7a416e225ac23c1f204ad66d786d079068c812a6610669a42ffa94ddf",
+    "research/shared_systems_audit.py": "b466ab033a970ef6f77f24688f97612ada96ee8316f9e0d48eec44007807c983",
+    "reference/feature_map.py": "62e959344358a035e444bd139fb5262e8d1003c0fa7bbcd80ffc957906fd9fa9"
+  },
+  "programs": [
+    {
+      "program": "build/run_laboratory.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "program": "reference/kernel.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "program": "research/evidence_models_audit.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "program": "research/policy_world_audit.py",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "program": "research/shared_systems_audit.py",
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "scope": "Exact same-environment clean-extraction reproduction; not field validation.",
+  "final_package_file_count": 104,
+  "final_packaged_scientific_sources_match_tested": true
+}

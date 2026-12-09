@@ -1,0 +1,520 @@
+platform,repository,account,created,pushed,last_activity,fork,archived,visibility,description,url,inspection,parent,branch
+GitHub,graylan0/KDIC-Radio-Android,graylan0,2018-06-14,2018-06-17,,True,False,public,fork for msp-waves-radio,https://github.com/graylan0/KDIC-Radio-Android,metadata_root_readme,GrinnellAppDev/KDIC-Radio-Android,develop
+GitHub,graylan0/creative-crypto,graylan0,2018-06-14,2018-05-30,,True,False,public,A front end for the @creativecrypto Steem account.,https://github.com/graylan0/creative-crypto,metadata_root_readme,jeffbernst/creative-crypto,master
+GitHub,graylan0/steem-sockobot,graylan0,2018-06-29,2018-07-02,,True,False,public,A steem bot for discord servers. Handles basic functionality and allows for easy addition of commands.,https://github.com/graylan0/steem-sockobot,metadata_root_readme,mys/steem-sockobot,master
+GitHub,graylan0/Swift-Radio-Pro,graylan0,2018-07-09,2018-06-14,,True,False,public,Professional Radio Station App - now supports Swift 4 / Xcode 9!,https://github.com/graylan0/Swift-Radio-Pro,metadata_root_readme,analogcode/Swift-Radio-Pro,master
+GitHub,graylan0/YouPHPTube,graylan0,2018-07-09,2018-07-09,,True,False,public,The Best YouTube Clone Script,https://github.com/graylan0/YouPHPTube,metadata_root_readme,WWBN/AVideo,master
+GitHub,graylan0/dtube-curation,graylan0,2018-07-11,2018-07-11,,True,False,public,,https://github.com/graylan0/dtube-curation,metadata_root_readme,dtube/dtube-curation,master
+GitHub,graylan0/flarum-mobile-android,graylan0,2018-07-21,2017-05-24,,True,False,public,An Android Webview wrapper for Flarum,https://github.com/graylan0/flarum-mobile-android,metadata_root_readme,SurfEdge/flarum-mobile-android,master
+GitHub,oneloveipfs/DTube-IPFS-Bot,oneloveipfs,2018-07-26,2021-12-16,,False,True,public,Discord bot to download DTube videos and adds to IPFS node,https://github.com/oneloveipfs/DTube-IPFS-Bot,metadata_recursive_tree_readme,,master
+GitHub,graylan0/DTube-IPFS-Bot,graylan0,2018-09-05,2018-08-17,,True,False,public,Discord bot to download DTube videos and adds to IPFS node,https://github.com/graylan0/DTube-IPFS-Bot,metadata_root_readme,oneloveipfs/DTube-IPFS-Bot,master
+GitHub,oneloveipfs/ipfsVideoUploader,oneloveipfs,2018-09-27,2024-08-05,,False,True,public,Cross-platform IPFS and Skynet uploader for 3Speak and DTube videos.,https://github.com/oneloveipfs/ipfsVideoUploader,metadata_recursive_tree_readme,,master
+GitHub,graylan0/steempay-wallet,graylan0,2018-09-28,2018-05-14,,True,False,public,Digital currency wallet app for STEEM/SBD,https://github.com/graylan0/steempay-wallet,metadata_root_readme,SteemPay/steempay-wallet,master
+GitHub,graylan0/woocommerce-steem-payment-method,graylan0,2018-12-08,2018-11-04,,True,False,public,WooCommerce - Steem as Payment Method,https://github.com/graylan0/woocommerce-steem-payment-method,metadata_root_readme,recrypto/woocommerce-steem,master
+GitHub,oneloveipfs/onelovecuration,oneloveipfs,2018-12-11,2021-12-05,,True,True,public,,https://github.com/oneloveipfs/onelovecuration,metadata_recursive_tree_readme,,master
+GitHub,graylan0/ipfsVideoUploader,graylan0,2019-03-19,2020-01-22,,True,False,public,Alternative IPFS uploader for DTube videos.,https://github.com/graylan0/ipfsVideoUploader,metadata_root_readme,oneloveipfs/ipfsVideoUploader,master
+GitHub,graylan0/condenser,graylan0,2019-06-02,2019-05-31,,True,False,public,The greatest application front-end to the Steem Blockchain.,https://github.com/graylan0/condenser,metadata_root_readme,steemit/condenser,master
+GitHub,graylan0/hivemind,graylan0,2019-06-02,2019-06-01,,True,False,public,Developer-friendly microservice powering social networks on the Steem blockchain.,https://github.com/graylan0/hivemind,metadata_root_readme,steemit/hivemind,master
+GitHub,graylan0/DTubeViewer,graylan0,2019-10-29,2019-09-23,,True,False,public,Unofficial DTube Android & iOS App with Flutter,https://github.com/graylan0/DTubeViewer,metadata_root_readme,bostrot/DTubeViewer,master
+GitHub,graylan0/Netrek,graylan0,2019-11-05,2019-11-04,,True,False,public,,https://github.com/graylan0/Netrek,metadata_root,PrestonHack/Netrek,master
+GitHub,graylan0/smoked,graylan0,2019-11-14,2019-11-13,,True,False,public,blockchain social network,https://github.com/graylan0/smoked,metadata_root_readme,smokenetwork/smoked,master
+GitHub,graylan0/openvpn-install,graylan0,2019-11-30,2019-10-16,,True,False,public,"OpenVPN road warrior installer for Debian, Ubuntu and CentOS",https://github.com/graylan0/openvpn-install,metadata_root_readme,Nyr/openvpn-install,master
+GitHub,graylan0/wp-steem,graylan0,2019-12-02,2017-10-23,,True,False,public,Publish Your WordPress Posts on Steem Blockchain!,https://github.com/graylan0/wp-steem,metadata_root_readme,recrypto/wp-steem,master
+GitHub,graylan0/esteem-surfer,graylan0,2020-01-28,2020-01-19,,True,False,public,"eSteem Surfer - reimagined desktop social wallet, contribute and get rewarded (for Windows, Mac, Linux)",https://github.com/graylan0/esteem-surfer,metadata_root_readme,ecency/esteem-surfer,master
+GitHub,graylan0/onelovedtube-front,graylan0,2020-02-07,2023-01-05,,False,False,public,Web Front End Using React Steem and IPFS,https://github.com/graylan0/onelovedtube-front,metadata_root_readme,,master
+GitHub,oneloveipfs/ipsync-client,oneloveipfs,2020-02-07,2024-06-19,,False,True,public,Receives IPFS hashes as new files are being uploaded,https://github.com/oneloveipfs/ipsync-client,metadata_recursive_tree_readme,,master
+GitHub,graylan0/streama,graylan0,2020-02-12,2020-02-10,,True,False,public,Self hosted streaming media server.,https://github.com/graylan0/streama,metadata_root_readme,streamaserver/streama,master
+GitHub,graylan0/steem,graylan0,2020-02-15,2020-02-15,,True,False,public,The blockchain for Smart Media Tokens (SMTs) and decentralized applications.,https://github.com/graylan0/steem,metadata_root_readme,steemit/steem,master
+GitHub,graylan0/steem-js,graylan0,2020-02-15,2020-02-11,,True,False,public,Steem.js the official JavaScript library for Steem blockchain,https://github.com/graylan0/steem-js,metadata_root_readme,steemit/steem-js,master
+GitHub,graylan0/woocommerce2vuestorefront,graylan0,2020-02-16,2019-11-13,,True,False,public,This is WooCommerce to Vue Storefront data bridge. Harness the power of Progressive Web Apps for Your Woo Commerce shop!,https://github.com/graylan0/woocommerce2vuestorefront,metadata_root_readme,DivanteLtd/woocommerce2vuestorefront,master
+GitHub,graylan0/imagehoster,graylan0,2020-02-20,2020-01-31,,True,False,public,Image uploader and proxy,https://github.com/graylan0/imagehoster,metadata_root_readme,Unhackables/imagehoster,master
+GitHub,graylan0/busy,graylan0,2020-02-21,2019-12-28,,True,False,public,Blockchain-based social network where anyone can earn rewards 🚀,https://github.com/graylan0/busy,metadata_root_readme,busyorg/busy,develop
+GitHub,graylan0/busy-api,graylan0,2020-02-23,2019-11-02,,True,False,public,,https://github.com/graylan0/busy-api,metadata_root_readme,busyorg/busy-api,develop
+GitHub,graylan0/faucet,graylan0,2020-03-07,2020-02-21,,True,False,public,Steemit Account Creation Web Application,https://github.com/graylan0/faucet,metadata_root_readme,steemit/faucet,master
+GitHub,graylan0/ipfs.busy.org,graylan0,2020-03-07,2018-08-27,,True,False,public,,https://github.com/graylan0/ipfs.busy.org,metadata_root,busyorg/ipfs.busy.org,master
+GitHub,graylan0/onelove,graylan0,2020-03-11,2023-01-25,,False,True,public,,https://github.com/graylan0/onelove,metadata_root_readme,,master
+GitHub,oneloveipfs/onelove-encoder-service,oneloveipfs,2020-05-03,2020-05-14,,False,True,public,A low cost video encoder for OneLoveIPFS service,https://github.com/oneloveipfs/onelove-encoder-service,metadata_recursive_tree_readme,,master
+GitHub,oneloveipfs/dmca,oneloveipfs,2021-04-21,2022-12-25,,False,True,public,DMCA blocklists for IPFS gateway,https://github.com/oneloveipfs/dmca,metadata_recursive_tree_readme,,main
+GitHub,oneloveipfs/olisc,oneloveipfs,2022-04-18,2023-01-11,,False,True,public,Multi-Network Transaction Scheduler API,https://github.com/oneloveipfs/olisc,metadata_recursive_tree_readme,,main
+GitHub,oneloveipfs/encoder-node,oneloveipfs,2022-10-14,2023-10-22,,False,True,public,Remote encoder node daemon for OneLoveIPFS uploader,https://github.com/oneloveipfs/encoder-node,metadata_recursive_tree_no_readme,,main
+GitHub,oneloveipfs/gpt-matrix-bridge,oneloveipfs,2023-02-19,2024-07-14,,False,True,public,Make GPT Discord bot accessible on Matrix,https://github.com/oneloveipfs/gpt-matrix-bridge,metadata_recursive_tree_readme,,master
+GitHub,graylan0/neo-gpt-humoid,graylan0,2023-02-23,2024-01-22,,False,False,public,Neo-GPT With thoughts.txt,https://github.com/graylan0/neo-gpt-humoid,metadata_root_readme,,main
+GitHub,graylan0/Quantum-Innovations-Snippets-AIGEN,graylan0,2023-02-24,2023-12-29,,False,False,public,"Using ChatGPT Plus, OCR, Erin, Imaginechat, Stable Diffusion, InvokeAI, DeliberateForInvoke, Neo-GPT, Neo-GPTPTT, stuff i'm forgetting here and Dave to give potential ideas and code snippets for Quantum Computing Usage.",https://github.com/graylan0/Quantum-Innovations-Snippets-AIGEN,metadata_root_readme,,main
+GitHub,graylan0/Medical.Psychology.AIGEN,graylan0,2023-03-01,2023-03-01,,False,False,public,Using ChatGPT Pro to come up with ideas for mental health and human brain function understanding.,https://github.com/graylan0/Medical.Psychology.AIGEN,metadata_root_readme,,main
+GitHub,graylan0/Python-Discord-Bot-Template,graylan0,2023-03-01,2023-02-20,,True,False,public,🐍 A simple template to start to code your own and personalized discord bot in Python programming language.,https://github.com/graylan0/Python-Discord-Bot-Template,metadata_root_readme,kkrypt0nn/Python-Discord-Bot-Template,main
+GitHub,graylan0/organized-repository-cooperation-accelerator,graylan0,2023-03-02,2023-05-09,,False,False,public,GPL 2.0,https://github.com/graylan0/organized-repository-cooperation-accelerator,metadata_root_readme,,main
+GitHub,graylan0/SpaceTime-Position-Format,graylan0,2023-03-05,2024-01-22,,False,False,public,,https://github.com/graylan0/SpaceTime-Position-Format,metadata_root_readme,,main
+GitHub,graylan0/Strangers_doorbell,graylan0,2023-03-09,2023-03-09,,True,False,public,I am turning my old iphones into ring doorbells because I don't have $69.999 to buy one ,https://github.com/graylan0/Strangers_doorbell,metadata_root,codingwithstrangers/Strangers_doorbell,main
+GitHub,graylan0/lovenasa-aigen,graylan0,2023-03-12,2023-03-12,,False,False,public,,https://github.com/graylan0/lovenasa-aigen,metadata_root_readme,,main
+GitHub,graylan0/gpt5-ptt,graylan0,2023-03-18,2023-04-07,,False,False,public,Generational Pre Trained Post Trained Transforming ,https://github.com/graylan0/gpt5-ptt,metadata_root_readme,,main
+GitHub,graylan0/hackertermnial,graylan0,2023-03-26,2023-03-25,,True,False,public,tui-rs revival project,https://github.com/graylan0/hackertermnial,metadata_root_readme,ratatui/ratatui,main
+GitHub,graylan0/freedom,graylan0,2023-03-31,2023-03-31,,True,False,public,Source code for Twitter's Recommendation Algorithm,https://github.com/graylan0/freedom,metadata_root_readme,twitter/the-algorithm,main
+GitHub,graylan0/gpt-llama-gui,graylan0,2023-04-01,2023-09-03,,False,False,public,"A chatbot-like interface with Python, Customtkinter and a GPT-Neo 125M language model",https://github.com/graylan0/gpt-llama-gui,metadata_root_readme,,main
+GitHub,graylan0/AI-Train,graylan0,2023-04-04,2024-01-05,,True,False,public,Hacking Books,https://github.com/graylan0/AI-Train,metadata_root,InspectorDidi/Hacking-Books,master
+GitHub,graylan0/colorized-thinking,graylan0,2023-04-04,2023-04-04,,False,False,public,A progression of different converstional idea generation systems with OpenAI GPT 3.5 Turbo,https://github.com/graylan0/colorized-thinking,metadata_root_readme,,main
+GitHub,graylan0/cooperationgpt,graylan0,2023-04-04,2024-02-20,,True,False,public,1.0 Beta,https://github.com/graylan0/cooperationgpt,metadata_root_readme,ACHolding/NOTGPTChat,main
+GitHub,graylan0/honeycomb-data,graylan0,2023-04-05,2023-04-05,,False,False,public,,https://github.com/graylan0/honeycomb-data,metadata_root,,main
+GitHub,graylan0/quantum-simulation-python,graylan0,2023-04-05,2023-04-05,,False,False,public," A collection of Python scripts for simulating various quantum systems and phenomena, inspired by fundamental equations in quantum mechanics.",https://github.com/graylan0/quantum-simulation-python,metadata_root_readme,,main
+GitHub,graylan0/llama-looper,graylan0,2023-04-06,2023-07-27,,False,False,public,Looping the Meta Llama to explore LLM technology,https://github.com/graylan0/llama-looper,metadata_root_readme,,main
+GitHub,graylan0/Trinity-Prediction-Trideque-Prophet-Bitcoin,graylan0,2023-04-07,2023-04-07,,False,False,public,,https://github.com/graylan0/Trinity-Prediction-Trideque-Prophet-Bitcoin,metadata_root_readme,,main
+GitHub,graylan0/matrix-loop,graylan0,2023-04-07,2023-04-07,,False,False,public,a looping matrix GPT 125M NEO,https://github.com/graylan0/matrix-loop,metadata_root_readme,,main
+GitHub,graylan0/molecule-info,graylan0,2023-04-07,2023-04-07,,False,False,public,,https://github.com/graylan0/molecule-info,metadata_root_readme,,main
+GitHub,graylan0/stable-diffusion-discord-bot,graylan0,2023-04-07,2023-03-30,,True,False,public,d,https://github.com/graylan0/stable-diffusion-discord-bot,metadata_root_readme,ausbitbank/stable-diffusion-discord-bot,main
+GitHub,graylan0/tensor-assisted-quantum-teleportation,graylan0,2023-04-07,2024-01-22,,False,False,public,,https://github.com/graylan0/tensor-assisted-quantum-teleportation,metadata_root_readme,,main
+GitHub,oneloveipfs/humoid-llama-bot,oneloveipfs,2023-04-07,2024-07-14,,False,True,public,Llama.cpp bot for use in the department of Humoids in OneLoveIPFS chat rooms.,https://github.com/oneloveipfs/humoid-llama-bot,metadata_recursive_tree_readme,,main
+GitHub,graylan0/Aeternitas,graylan0,2023-04-08,2023-04-15,,False,False,public,Intercommunication loop between Llama model and GPT-Neo.,https://github.com/graylan0/Aeternitas,metadata_root_readme,,main
+GitHub,graylan0/gpt-llama-shell,graylan0,2023-04-11,2023-02-18,,True,False,public,GPT-Shell is an OpenAI based chat-bot that is similar to OpenAI's ChatGPT. Also allows creating Dalle2 images.,https://github.com/graylan0/gpt-llama-shell,metadata_root_readme,firtoz/GPT-Shell,main
+GitHub,graylan0/rust-snippets,graylan0,2023-04-11,2023-04-11,,False,False,public,counter app for rust,https://github.com/graylan0/rust-snippets,metadata_root_readme,,main
+GitHub,graylan0/GPTVision-plugin,graylan0,2023-04-14,2023-11-17,,False,False,public,,https://github.com/graylan0/GPTVision-plugin,metadata_root_readme,,main
+GitHub,graylan0/quantum-gates,graylan0,2023-04-14,2024-01-22,,False,False,public,for this IBM Quantum Compeitiuon ,https://github.com/graylan0/quantum-gates,metadata_root_readme,,main
+GitHub,graylan0/studio-lab-examples,graylan0,2023-04-14,2023-03-21,,True,False,public,Example notebooks for working with SageMaker Studio Lab. Sign up for an account at the link below!,https://github.com/graylan0/studio-lab-examples,metadata_root_readme,aws/studio-lab-examples,main
+GitHub,graylan0/gpt-llama-intercommunication-gui,graylan0,2023-04-15,2023-04-21,,False,False,public,,https://github.com/graylan0/gpt-llama-intercommunication-gui,metadata_root_readme,,main
+GitHub,graylan0/ibm-quantum-gate-programs,graylan0,2023-04-15,2024-01-22,,False,False,public,IBM Quantum Programs (Running),https://github.com/graylan0/ibm-quantum-gate-programs,metadata_root_readme,,main
+GitHub,graylan0/quantum-folding,graylan0,2023-04-18,2023-04-18,,False,False,public,Exploring Quantum Folding Gates for more Qubit fun,https://github.com/graylan0/quantum-folding,metadata_root,,main
+GitHub,graylan0/chatgpt-intercom-plugins,graylan0,2023-04-19,2023-04-30,,False,False,public,idk.. some kinda chatgpt alpha tests ,https://github.com/graylan0/chatgpt-intercom-plugins,metadata_root_readme,,main
+GitHub,graylan0/rsa_pwn_ideas,graylan0,2023-04-19,2023-04-30,,False,False,public,,https://github.com/graylan0/rsa_pwn_ideas,metadata_root_readme,,main
+GitHub,graylan0/the-kitchen-sink,graylan0,2023-04-29,2023-04-30,,False,False,public,Literally everything but the kitchen sink! GPT4 API + Llama + GPT-NEO 125m Intercom AI,https://github.com/graylan0/the-kitchen-sink,metadata_root_readme,,main
+GitHub,graylan0/intercom-chatgpt-plugin,graylan0,2023-05-01,2023-05-01,,False,False,public,intercom ai using neo gpt llama gpt4 and chatgpt plugins,https://github.com/graylan0/intercom-chatgpt-plugin,metadata_root,,main
+GitHub,graylan0/ai-time,graylan0,2023-05-04,2023-05-04,,False,False,public,"In CRAT, ""time"" is a measure of computational resources used rather than a constant flow. For example, an AI could say that a task took 1000 CRAT units if it required a certain amount of computational power and resources.",https://github.com/graylan0/ai-time,metadata_root_readme,,main
+GitHub,graylan0/quantum-bit-flip-error-correction-ibm-quantum-competition,graylan0,2023-05-08,2023-07-07,,False,False,public,,https://github.com/graylan0/quantum-bit-flip-error-correction-ibm-quantum-competition,metadata_root_readme,,main
+GitHub,graylan0/quantum-machine-learning,graylan0,2023-05-08,2023-11-08,,False,False,public, A Quantum Exploratory Experience. ,https://github.com/graylan0/quantum-machine-learning,metadata_root_readme,,main
+GitHub,graylan0/quantum_discord_example,graylan0,2023-05-14,2023-05-14,,False,False,public,,https://github.com/graylan0/quantum_discord_example,metadata_root_readme,,main
+GitHub,graylan0/tetryonics-python-ideas,graylan0,2023-05-14,2023-06-27,,False,False,public,,https://github.com/graylan0/tetryonics-python-ideas,metadata_root_readme,,main
+GitHub,graylan0/Aeternitas-Twitch,graylan0,2023-05-15,2023-05-14,,False,False,public,Streaming Backend Software,https://github.com/graylan0/Aeternitas-Twitch,metadata_root_readme,,master
+GitHub,graylan0/GPTWhitepapers,graylan0,2023-05-27,2023-05-27,,True,False,public,5.13.20XX v0.x.a,https://github.com/graylan0/GPTWhitepapers,metadata_root_readme,ACHolding/GPTWhitepapers,main
+GitHub,graylan0/gpt-llama-falcon-intercommunication,graylan0,2023-05-27,2023-05-31,,False,False,public,intercommunication AI GPT + llama + falcon,https://github.com/graylan0/gpt-llama-falcon-intercommunication,metadata_root,,main
+GitHub,graylan0/Auto-GPT,graylan0,2023-06-10,2023-06-10,,True,False,public,An experimental open-source attempt to make GPT-4 fully autonomous.,https://github.com/graylan0/Auto-GPT,metadata_root_readme,Significant-Gravitas/AutoGPT,master
+GitHub,graylan0/psycho-detection,graylan0,2023-06-16,2024-01-22,,False,False,public,,https://github.com/graylan0/psycho-detection,metadata_root_readme,,main
+GitHub,graylan0/ticTacToe,graylan0,2023-07-10,2023-07-09,,True,False,public,,https://github.com/graylan0/ticTacToe,metadata_root_readme,SharieRhea/TicTacToe,master
+GitHub,graylan0/TwitchPlaysLLMTimeTraveler,graylan0,2023-07-11,2023-07-14,,True,False,public,LTT (LLM Time Traveler) is a text-based choose-your-own-adventure game (ie. AI dungeon) set within a historic  time period. ,https://github.com/graylan0/TwitchPlaysLLMTimeTraveler,metadata_root_readme,Fuehnix/TwitchPlaysLLMTimeTraveler,main
+GitHub,graylan0/davekit,graylan0,2023-07-14,2023-07-14,,True,False,public,"Davekit is a fork of Qiskit for Advanced Machine Learning model Do anything very excellent (Dave)is an open-source SDK for working with quantum computers at the level of circuits, algorithms, and application modules.",https://github.com/graylan0/davekit,metadata_root_readme,Qiskit/qiskit-metapackage,master
+GitHub,graylan0/davekit-aer,graylan0,2023-07-14,2023-07-14,,True,False,public,Aer is a high performance simulator for quantum circuits that includes noise models,https://github.com/graylan0/davekit-aer,metadata_root_readme,Qiskit/qiskit-aer,main
+GitHub,graylan0/twitch_time,graylan0,2023-07-14,2023-08-16,,False,False,public,time hacking GPT + Dall-e,https://github.com/graylan0/twitch_time,metadata_root_readme,,main
+GitHub,graylan0/multiverse_generator,graylan0,2023-07-20,2023-09-12,,False,False,public,"A Project using TriDeque, Twitch, and OpenAI LLM ChatGPT 3.5 Turbo",https://github.com/graylan0/multiverse_generator,metadata_root_readme,,main
+GitHub,graylan0/gptcomputer,graylan0,2023-07-24,2023-07-24,,False,False,public,Two GPT Neo Instances learning how to use a Computer with Ascii Art,https://github.com/graylan0/gptcomputer,metadata_root_readme,,main
+GitHub,graylan0/webcalls-plugin,graylan0,2023-07-24,2023-07-24,,False,False,public,A plugin for ChatGPT that retrives Web URLs and Github code,https://github.com/graylan0/webcalls-plugin,metadata_root_readme,,main
+GitHub,graylan0/gptgzip,graylan0,2023-07-25,2023-07-26,,False,False,public,Using ChatGPT 3.5 Turbo with Compress Data Packages,https://github.com/graylan0/gptgzip,metadata_root_readme,,main
+GitHub,graylan0/gptyoutube,graylan0,2023-07-25,2023-07-25,,False,False,public,GPT YouTube Script to collecting Youtube information into summerized AI training logs.,https://github.com/graylan0/gptyoutube,metadata_root_readme,,main
+GitHub,graylan0/ModeZion,graylan0,2023-07-31,2023-11-28,,False,False,public,A graphics user interface with the latest LLM and image model AI technology . Includes llama2 and Stable Diffusion and barkAI,https://github.com/graylan0/ModeZion,metadata_root_readme,,main
+GitHub,graylan0/dotsetup,graylan0,2023-07-31,2023-07-31,,True,False,public,Windows installer project in .NET,https://github.com/graylan0/dotsetup,metadata_root_readme,dotsetup/dotsetup,master
+GitHub,graylan0/bark,graylan0,2023-08-02,2023-07-19,,True,False,public,🔊 Text-Prompted Generative Audio Model,https://github.com/graylan0/bark,metadata_root_readme,suno-ai/bark,main
+GitHub,graylan0/bark-api,graylan0,2023-08-02,2023-06-13,,True,False,public,"This repository includes integrations of  both a Platground(UI) and API endpoints, allowing us to fully utilize the capabilities of the model - suno-ai/bark repository,a cutting-edge text-to-audio transformer model. To facilitate easy deployment, I have also written a Dockerfile, enabling us to host the model within a container on our server",https://github.com/graylan0/bark-api,metadata_root_readme,siva010928/Stable-Diffusion,master
+GitHub,graylan0/voicefixer,graylan0,2023-08-03,2023-08-01,,True,False,public,General Speech Restoration,https://github.com/graylan0/voicefixer,metadata_root_readme,haoheliu/voicefixer,main
+GitHub,graylan0/flash-attention,graylan0,2023-08-05,2023-08-01,,True,False,public,Fast and memory-efficient exact attention,https://github.com/graylan0/flash-attention,metadata_root_readme,Dao-AILab/flash-attention,main
+GitHub,graylan0/twitch-interactive-overlay,graylan0,2023-08-11,2023-08-11,,False,False,public,,https://github.com/graylan0/twitch-interactive-overlay,metadata_root_readme,,main
+GitHub,graylan0/booker,graylan0,2023-08-13,2023-08-16,,True,False,public,,https://github.com/graylan0/booker,metadata_root_readme,twny/booker,main
+GitHub,graylan0/Firebot_Superhacker,graylan0,2023-08-20,2023-08-12,,True,False,public,doing stuff with llms and hacking and a bot for twitch,https://github.com/graylan0/Firebot_Superhacker,metadata_root_readme,crowbartools/Firebot,master
+GitHub,graylan0/humoids.com,graylan0,2023-08-21,2023-10-10,,False,False,public,Humoids.com; a web-based application that provides weather insights and location based activity suggestions based on latitude longitude user-provided coordinates.,https://github.com/graylan0/humoids.com,metadata_root_readme,,main
+GitHub,graylan0/taco,graylan0,2023-08-21,2023-08-21,,True,False,public,Free Weather Forecast API for commercial use,https://github.com/graylan0/taco,metadata_root_readme,open-meteo/open-meteo,main
+GitHub,graylan0/vibe-rater,graylan0,2023-08-23,2023-08-12,,True,False,public,vibecheckin',https://github.com/graylan0/vibe-rater,metadata_root_readme,ChrissieCodes/vibe-rater,master
+GitHub,graylan0/gpt-cameraman,graylan0,2023-08-27,2023-08-27,,False,False,public,stablediffusion+gpt+bark camera man/woman/robatian testing/ideas,https://github.com/graylan0/gpt-cameraman,metadata_root_readme,,main
+GitHub,graylan0/llama2-games-template,graylan0,2023-09-03,2023-10-29,,False,False,public,Llama2 GUI games templates,https://github.com/graylan0/llama2-games-template,metadata_root_readme,,main
+GitHub,graylan0/Dave-Car,graylan0,2023-09-06,2023-09-06,,False,False,public,dave's car,https://github.com/graylan0/Dave-Car,metadata_root,,main
+GitHub,graylan0/mode-goat,graylan0,2023-09-08,2023-09-15,,False,False,public,"Mode Goat is another mode AI system that generates content. This time in the form of .mp4. Using Llama2(language) , OCR(tesseract) and Stable diffusion(image)",https://github.com/graylan0/mode-goat,metadata_root_readme,,main
+GitHub,graylan0/sd-webui-controlnet,graylan0,2023-09-11,2023-09-11,,True,False,public,WebUI extension for ControlNet,https://github.com/graylan0/sd-webui-controlnet,metadata_root_readme,Mikubill/sd-webui-controlnet,main
+GitHub,graylan0/sd-webui-deforum,graylan0,2023-09-11,2023-09-11,,True,False,public,Deforum extension for AUTOMATIC1111's Stable Diffusion webui,https://github.com/graylan0/sd-webui-deforum,metadata_root_readme,deforum/sd-webui-deforum,automatic1111-webui
+GitHub,graylan0/davelegs,graylan0,2023-09-13,2023-09-13,,True,False,public,making legs for dave,https://github.com/graylan0/davelegs,metadata_root_readme,ZiwenZhuang/parkour,main
+GitHub,graylan0/Python-Simplified,graylan0,2023-09-14,2023-09-14,,False,False,public,,https://github.com/graylan0/Python-Simplified,metadata_root_readme,,main
+GitHub,graylan0/llama-teach-templates,graylan0,2023-09-14,2023-09-14,,False,False,public,"templates for a llama2 teacher application for schools,colleges,students, and adults. ",https://github.com/graylan0/llama-teach-templates,metadata_root,,main
+GitHub,graylan0/twitch-mechanic,graylan0,2023-09-17,2023-09-25,,False,False,public,A Mechanic Designed to help users with issues in twitch chatrooms,https://github.com/graylan0/twitch-mechanic,metadata_root_readme,,main
+GitHub,graylan0/pyobd,graylan0,2023-09-25,2023-09-19,,True,False,public,open source obd2 car diagnostics program - reuploaded ,https://github.com/graylan0/pyobd,metadata_root_readme,barracuda-fsh/pyobd,main
+GitHub,graylan0/purple-llama,graylan0,2023-09-26,2023-09-29,,False,False,public,Llama2 on Twitch.tv using twitchio and fastapi ,https://github.com/graylan0/purple-llama,metadata_root_readme,,main
+GitHub,graylan0/koboldcpp,graylan0,2023-09-29,2023-09-29,,True,False,public,A simple one-file way to run various GGML models with KoboldAI's UI,https://github.com/graylan0/koboldcpp,metadata_root_readme,LostRuins/koboldcpp,concedo
+GitHub,graylan0/customer-qml,graylan0,2023-10-12,2024-01-22,,False,False,public,Building a toolkit for Verizon Customer Service Reps to Better help Customers needs,https://github.com/graylan0/customer-qml,metadata_root_readme,,main
+GitHub,graylan0/mental-health-qml,graylan0,2023-10-22,2024-01-22,,False,False,public,,https://github.com/graylan0/mental-health-qml,metadata_root_readme,,main
+GitHub,graylan0/alien-contact-tests-qml,graylan0,2023-10-23,2023-11-12,,False,False,public,,https://github.com/graylan0/alien-contact-tests-qml,metadata_root_readme,,main
+GitHub,graylan0/super-coder-qml,graylan0,2023-10-23,2023-11-14,,False,False,public,"Quantum Powered Integrated Development Environment Using GPT4, Pennylane, and Weaviate",https://github.com/graylan0/super-coder-qml,metadata_root_readme,,main
+GitHub,graylan0/nfl-big-data-bowl-2024,graylan0,2023-10-25,2024-01-22,,False,False,public,,https://github.com/graylan0/nfl-big-data-bowl-2024,metadata_root_readme,,main
+GitHub,graylan0/gpt4-tui-commander,graylan0,2023-10-28,2023-10-28,,False,False,public,,https://github.com/graylan0/gpt4-tui-commander,metadata_root,,main
+GitHub,graylan0/quantum-firefighting-ideas,graylan0,2023-10-31,2023-10-31,,False,False,public,,https://github.com/graylan0/quantum-firefighting-ideas,metadata_root,,main
+GitHub,graylan0/orca-simulations,graylan0,2023-11-04,2023-11-04,,False,False,public,,https://github.com/graylan0/orca-simulations,metadata_root,,main
+GitHub,graylan0/codenameorca-grokai-demos,graylan0,2023-11-05,2024-01-22,,False,False,public,,https://github.com/graylan0/codenameorca-grokai-demos,metadata_root_readme,,main
+GitHub,graylan0/movie-director-qml,graylan0,2023-11-05,2024-01-22,,False,False,public,,https://github.com/graylan0/movie-director-qml,metadata_root_readme,,main
+GitHub,graylan0/psychosis-detector-android,graylan0,2023-11-07,2024-01-22,,False,False,public,,https://github.com/graylan0/psychosis-detector-android,metadata_root_readme,,main
+GitHub,graylan0/ArGoggles,graylan0,2023-11-09,2023-11-09,,True,False,public,augmented reality googles ui,https://github.com/graylan0/ArGoggles,metadata_root,Dani-Stem/ArGoggles,main
+GitHub,graylan0/multiverse-communicator,graylan0,2023-11-09,2023-11-23,,False,False,public,a multiverse com test using gpt4-vision model,https://github.com/graylan0/multiverse-communicator,metadata_root_readme,,main
+GitHub,graylan0/QuantumVerse-NLP,graylan0,2023-11-11,2023-11-13,,False,False,public,,https://github.com/graylan0/QuantumVerse-NLP,metadata_root_readme,,main
+GitHub,graylan0/Educational-Repo-For-Science,graylan0,2023-11-17,2023-11-17,,False,False,public,exploring automatic educational publication using llama2-vision,https://github.com/graylan0/Educational-Repo-For-Science,metadata_root_readme,,main
+GitHub,graylan0/ModeCN,graylan0,2023-11-17,2023-11-17,,False,False,public,Chinese Mandarin Pandathon Python Supercoder,https://github.com/graylan0/ModeCN,metadata_root,,main
+GitHub,graylan0/job-hunter,graylan0,2023-11-17,2023-11-17,,False,False,public,A project designed to programmatically find and apply for jobs without spam.,https://github.com/graylan0/job-hunter,metadata_root,,main
+GitHub,graylan0/weaviate-toolkit-py,graylan0,2023-11-18,2023-11-18,,False,False,public,,https://github.com/graylan0/weaviate-toolkit-py,metadata_root,,main
+GitHub,graylan0/Multiversal-Communication-DarkEnergy,graylan0,2023-11-24,2024-01-22,,False,False,public,,https://github.com/graylan0/Multiversal-Communication-DarkEnergy,metadata_root_readme,,main
+GitHub,graylan0/humoid-gui,graylan0,2023-11-30,2024-03-18,,False,False,public,,https://github.com/graylan0/humoid-gui,metadata_root_readme,,main
+GitHub,graylan0/TwitchAgents,graylan0,2023-12-07,2023-12-03,,True,False,public,"AI powered Twitch bots that can interact with the audience using TwitchIO Sqlite, and XML",https://github.com/graylan0/TwitchAgents,metadata_root_readme,BlaiseLabs/TwitchAgents,main
+GitHub,graylan0/humoid-gui-edge-tests,graylan0,2023-12-08,2023-12-16,,False,False,public,edge testing for humoid gui ((ultimate safety requirements)) ,https://github.com/graylan0/humoid-gui-edge-tests,metadata_root_readme,,main
+GitHub,graylan0/MaterialDesignInXamlToolkit,graylan0,2023-12-14,2023-12-14,,True,False,public,"Google's Material Design in XAML & WPF, for C# & VB.Net. ",https://github.com/graylan0/MaterialDesignInXamlToolkit,metadata_root_readme,MaterialDesignInXAML/MaterialDesignInXamlToolkit,master
+GitHub,graylan0/humoid-rust-edge,graylan0,2023-12-19,2023-12-19,,False,False,public,,https://github.com/graylan0/humoid-rust-edge,metadata_root_readme,,main
+GitHub,graylan0/webinar-aws-sagemaker-inferencing,graylan0,2023-12-19,2023-12-19,,True,False,public,"Forked version of an open source bundle I created, in order to modify it for stream purposes",https://github.com/graylan0/webinar-aws-sagemaker-inferencing,metadata_root_readme,DuckTapeDevOps/webinar-aws-sagemaker-inferencing,main
+GitHub,graylan0/absync,graylan0,2023-12-24,2023-12-24,,False,False,public,,https://github.com/graylan0/absync,metadata_root,,main
+GitHub,graylan0/codename-taco-sparkles,graylan0,2023-12-24,2023-12-25,,False,False,public,,https://github.com/graylan0/codename-taco-sparkles,metadata_root_readme,,main
+GitHub,graylan0/q-logs,graylan0,2024-01-02,2024-01-02,,False,False,public,q loggin's,https://github.com/graylan0/q-logs,metadata_root,,main
+GitHub,graylan0/compassion-mapping-llm,graylan0,2024-01-04,2024-01-29,,False,False,public,,https://github.com/graylan0/compassion-mapping-llm,metadata_root_readme,,main
+GitHub,graylan0/phi-2-multiversal-chunking-token-chunking-demo,graylan0,2024-01-07,2024-01-07,,False,False,public,,https://github.com/graylan0/phi-2-multiversal-chunking-token-chunking-demo,metadata_root_readme,,main
+GitHub,graylan0/manjaro_dave,graylan0,2024-01-08,2024-01-08,,False,False,public,Operating System With an AI Built in it. for myself. (warning experimental) ,https://github.com/graylan0/manjaro_dave,metadata_root,,main
+GitHub,graylan0/post-quantum-crypto,graylan0,2024-01-09,2024-01-09,,False,False,public,,https://github.com/graylan0/post-quantum-crypto,metadata_root,,main
+GitHub,graylan0/quantum-frustration-meter,graylan0,2024-01-12,2024-01-22,,False,False,public,,https://github.com/graylan0/quantum-frustration-meter,metadata_root_readme,,main
+GitHub,graylan0/color-clocks,graylan0,2024-01-14,2024-01-22,,False,False,public,,https://github.com/graylan0/color-clocks,metadata_root_readme,,main
+GitHub,graylan0/AirQuanta,graylan0,2024-01-17,2024-01-17,,False,False,public,a collection of ideas for (notAirbnb Short Term Rentals),https://github.com/graylan0/AirQuanta,metadata_root,,main
+GitHub,graylan0/employee-stress-meter,graylan0,2024-01-17,2024-01-22,,False,False,public,,https://github.com/graylan0/employee-stress-meter,metadata_root_readme,,main
+GitHub,graylan0/notairbnb-ideas-freedom-stop-homelessness,graylan0,2024-01-18,2024-01-22,,False,False,public,,https://github.com/graylan0/notairbnb-ideas-freedom-stop-homelessness,metadata_root_readme,,main
+GitHub,graylan0/nothaier-quantum-food-ideas,graylan0,2024-01-20,2024-01-22,,False,False,public,,https://github.com/graylan0/nothaier-quantum-food-ideas,metadata_root_readme,,main
+GitHub,graylan0/quantum-visual-checkout-timer,graylan0,2024-01-23,2024-01-28,,False,False,public,Colobit Visual Timers ,https://github.com/graylan0/quantum-visual-checkout-timer,metadata_root_readme,,main
+GitHub,graylan0/boop-boop-mood-rings,graylan0,2024-01-29,2024-01-29,,False,False,public, mood rings for boop,https://github.com/graylan0/boop-boop-mood-rings,metadata_root_readme,,main
+GitHub,graylan0/colobit-boop,graylan0,2024-01-30,2024-01-30,,False,False,public,,https://github.com/graylan0/colobit-boop,metadata_root_readme,,main
+GitHub,graylan0/quantum-netstat,graylan0,2024-02-03,2024-02-09,,False,False,public,,https://github.com/graylan0/quantum-netstat,metadata_root,,main
+GitHub,graylan0/market-adversary-report,graylan0,2024-02-10,2024-02-11,,False,False,public,made cuz at&t keep trying to manipulate me into quitting my DSL,https://github.com/graylan0/market-adversary-report,metadata_root,,main
+GitHub,graylan0/employee-finder-infosec,graylan0,2024-02-11,2024-02-11,,False,False,public,,https://github.com/graylan0/employee-finder-infosec,metadata_root_readme,,main
+GitLab,w.rhino420/ethereal-backup-with-full-logs-gpl-2.0,w.rhino420,2024-03-12,,2024-03-12,False,False,public,,https://gitlab.com/w.rhino420/ethereal-backup-with-full-logs-gpl-2.0,metadata_root_tree_archive_extracted,,main
+GitLab,graylan01/quantum-antivirus,graylan01,2024-04-28,,2024-06-29,False,False,public,,https://gitlab.com/graylan01/quantum-antivirus,metadata_root_tree_readme,,main
+GitLab,graylan01/hunger-prediction-food-location-sources,graylan01,2024-05-06,,2024-11-20,False,False,public,,https://gitlab.com/graylan01/hunger-prediction-food-location-sources,metadata_root_tree_readme,,main
+GitLab,graylan01/quantum-word-game,graylan01,2024-05-27,,2024-05-27,False,False,public,,https://gitlab.com/graylan01/quantum-word-game,metadata_root_tree_readme,,main
+GitLab,graylan01/sim-prompts,graylan01,2024-05-29,,2024-05-29,False,False,public,,https://gitlab.com/graylan01/sim-prompts,metadata_root_tree_readme,,main
+GitLab,graylan01/llama-chat-kivymd,graylan01,2024-05-30,,2024-05-30,False,False,public,,https://gitlab.com/graylan01/llama-chat-kivymd,metadata_root_tree_readme,,main
+GitLab,graylan01/purple-kivymd,graylan01,2024-05-30,,2024-05-30,False,False,public,,https://gitlab.com/graylan01/purple-kivymd,metadata_root_tree_readme,,main
+GitLab,graylan01/quantum-harmony,graylan01,2024-05-30,,2024-07-25,False,False,public,,https://gitlab.com/graylan01/quantum-harmony,metadata_root_tree_readme,,main
+GitLab,graylan01/tinker-movie,graylan01,2024-06-04,,2024-06-15,False,False,public,,https://gitlab.com/graylan01/tinker-movie,metadata_root_tree_readme,,main
+GitLab,graylan01/nanobot-chicken-health-scanner,graylan01,2024-06-08,,2024-06-08,False,False,public,,https://gitlab.com/graylan01/nanobot-chicken-health-scanner,metadata_root_tree_readme,,main
+GitLab,graylan01/dart-multiverse,graylan01,2024-06-09,,2024-06-09,False,False,public,,https://gitlab.com/graylan01/dart-multiverse,metadata_root_tree_readme,,main
+GitLab,graylan01/multi-modal-simulated-human-health-scanner,graylan01,2024-06-09,,2024-06-09,False,False,public,,https://gitlab.com/graylan01/multi-modal-simulated-human-health-scanner,metadata_root_tree_readme,,main
+GitLab,graylan01/non-locality-information-theory,graylan01,2024-06-10,,2024-06-10,False,False,public,,https://gitlab.com/graylan01/non-locality-information-theory,metadata_root_tree_readme,,main
+GitLab,graylan01/quantum-journal,graylan01,2024-06-11,,2024-06-11,False,False,public,,https://gitlab.com/graylan01/quantum-journal,metadata_root_tree_readme,,main
+GitLab,graylan01/physics_log,graylan01,2024-06-12,,2024-06-12,False,False,public,,https://gitlab.com/graylan01/physics_log,metadata_root_tree_readme,,main
+GitLab,graylan01/humoid-gui,graylan01,2024-06-13,,2024-11-18,False,False,public,,https://gitlab.com/graylan01/humoid-gui,metadata_root_tree_readme,,main
+GitLab,graylan01/quantum-hybrid-cryptography,graylan01,2024-06-14,,2024-06-15,False,False,public,,https://gitlab.com/graylan01/quantum-hybrid-cryptography,metadata_root_tree,,main
+GitLab,graylan01/human-android-teacher,graylan01,2024-06-15,,2024-06-16,False,False,public,,https://gitlab.com/graylan01/human-android-teacher,metadata_root_tree_readme,,main
+GitLab,graylan01/telesafe.v1,graylan01,2024-06-15,,2024-06-17,False,False,public,,https://gitlab.com/graylan01/telesafe.v1,metadata_root_tree_readme,,main
+GitLab,graylan01/codename-orca,graylan01,2024-06-17,,2024-06-29,False,False,public,,https://gitlab.com/graylan01/codename-orca,metadata_root_tree_readme,,main
+GitLab,graylan01/everyone-must-build-qkd-to-save-the-internet,graylan01,2024-06-18,,2024-06-18,False,False,public,,https://gitlab.com/graylan01/everyone-must-build-qkd-to-save-the-internet,metadata_root_tree_readme,,main
+GitLab,graylan01/custom-instructions,graylan01,2024-06-19,,2024-06-19,False,False,public,,https://gitlab.com/graylan01/custom-instructions,metadata_only,,main
+GitLab,graylan01/youth-telesafe-youtube,graylan01,2024-06-19,,2024-06-19,False,False,public,,https://gitlab.com/graylan01/youth-telesafe-youtube,metadata_root_tree,,main
+GitLab,graylan01/quantum-foam-nanobot-systems,graylan01,2024-06-20,,2024-06-27,False,False,public,,https://gitlab.com/graylan01/quantum-foam-nanobot-systems,metadata_root_tree,,main
+GitLab,graylan01/ti-1,graylan01,2024-06-20,,2024-08-16,False,False,public,,https://gitlab.com/graylan01/ti-1,metadata_root_tree_readme,,main
+GitLab,graylan01/graylan-quantum-books,graylan01,2024-06-22,,2024-06-22,False,False,public,,https://gitlab.com/graylan01/graylan-quantum-books,metadata_only,,main
+GitLab,graylan01/quantum_delivery_driver,graylan01,2024-06-23,,2024-06-23,False,False,public,,https://gitlab.com/graylan01/quantum_delivery_driver,metadata_only,,main
+GitLab,graylan01/telecloud,graylan01,2024-06-23,,2024-06-23,False,False,public,,https://gitlab.com/graylan01/telecloud,metadata_only,,main
+GitLab,graylan01/nanobot-a-thon,graylan01,2024-06-25,,2024-06-25,False,False,public,,https://gitlab.com/graylan01/nanobot-a-thon,metadata_only,,main
+GitLab,graylan01/quantum_bread_app,graylan01,2024-06-26,,2024-06-27,False,False,public,,https://gitlab.com/graylan01/quantum_bread_app,metadata_only,,main
+GitLab,graylan01/quantum_farmer,graylan01,2024-06-26,,2024-06-26,False,False,public,,https://gitlab.com/graylan01/quantum_farmer,metadata_only,,main
+GitLab,graylan01/chromo-indicators,graylan01,2024-06-28,,2024-06-29,False,False,public,,https://gitlab.com/graylan01/chromo-indicators,metadata_only,,main
+GitLab,graylan01/etherealized_scanner,graylan01,2024-06-29,,2024-06-30,False,False,public,,https://gitlab.com/graylan01/etherealized_scanner,metadata_only,,main
+GitLab,graylan01/hacking-with-friends-a-letter-to-google-ceo,graylan01,2024-07-01,,2024-07-01,False,False,public,,https://gitlab.com/graylan01/hacking-with-friends-a-letter-to-google-ceo,metadata_only,,main
+GitLab,graylan01/non-human-dimensional-entities,graylan01,2024-07-01,,2024-07-01,False,False,public,,https://gitlab.com/graylan01/non-human-dimensional-entities,metadata_only,,main
+GitLab,graylan01/stealthy-quantum-noise-emergency-research,graylan01,2024-07-01,,2024-07-01,False,False,public,,https://gitlab.com/graylan01/stealthy-quantum-noise-emergency-research,metadata_only,,main
+GitLab,graylan01/quantum_browser_security_scanner,graylan01,2024-07-02,,2024-07-02,False,False,public,,https://gitlab.com/graylan01/quantum_browser_security_scanner,metadata_only,,main
+GitLab,graylan01/color_barcodes,graylan01,2024-07-07,,2024-07-08,False,False,public,,https://gitlab.com/graylan01/color_barcodes,metadata_only,,main
+GitLab,graylan01/florida-everglades-nanobot-pollution-scanner,graylan01,2024-07-07,,2024-07-07,False,False,public,,https://gitlab.com/graylan01/florida-everglades-nanobot-pollution-scanner,metadata_only,,main
+GitLab,graylan01/rainbow-economics,graylan01,2024-07-08,,2024-07-08,False,False,public,,https://gitlab.com/graylan01/rainbow-economics,metadata_only,,main
+GitLab,graylan01/rainbow_road_scanner,graylan01,2024-07-10,,2024-07-10,False,False,public,,https://gitlab.com/graylan01/rainbow_road_scanner,metadata_only,,main
+GitLab,graylan01/mit_admissions_specialist,graylan01,2024-07-12,,2024-07-12,False,False,public,,https://gitlab.com/graylan01/mit_admissions_specialist,metadata_only,,main
+GitLab,graylan01/rainbow_delivery_scanner,graylan01,2024-07-12,,2024-07-27,False,False,public,,https://gitlab.com/graylan01/rainbow_delivery_scanner,metadata_only,,main
+GitLab,graylan01/quantum_economic_indicator,graylan01,2024-07-18,,2024-07-18,False,False,public,,https://gitlab.com/graylan01/quantum_economic_indicator,metadata_only,,main
+GitLab,graylan01/can-boops-be-secure,graylan01,2024-07-23,,2024-07-23,False,False,public,,https://gitlab.com/graylan01/can-boops-be-secure,metadata_only,,main
+GitLab,graylan01/boop-shopping,graylan01,2024-07-29,,2024-07-29,False,False,public,,https://gitlab.com/graylan01/boop-shopping,metadata_only,,main
+GitLab,graylan01/hypertime_cancer_scanner,graylan01,2024-07-31,,2024-07-31,False,False,public,,https://gitlab.com/graylan01/hypertime_cancer_scanner,metadata_only,,main
+GitLab,graylan01/dave-maps,graylan01,2024-08-03,,2024-08-03,False,False,public,,https://gitlab.com/graylan01/dave-maps,metadata_only,,main
+GitLab,graylan01/flightreport-uap-scan,graylan01,2024-08-03,,2024-08-03,False,False,public,,https://gitlab.com/graylan01/flightreport-uap-scan,metadata_only,,main
+GitLab,graylan01/hypertime-routes,graylan01,2024-08-03,,2024-08-04,False,False,public,,https://gitlab.com/graylan01/hypertime-routes,metadata_only,,main
+GitLab,graylan01/taco-freedom-creator,graylan01,2024-08-04,,2024-08-04,False,False,public,,https://gitlab.com/graylan01/taco-freedom-creator,metadata_only,,main
+GitLab,graylan01/tacopo-scanner,graylan01,2024-08-04,,2024-08-04,False,False,public,,https://gitlab.com/graylan01/tacopo-scanner,metadata_only,,main
+GitLab,graylan01/superfood-tacoai-hackthefoodplanet-loveagape,graylan01,2024-08-06,,2024-08-12,False,False,public,,https://gitlab.com/graylan01/superfood-tacoai-hackthefoodplanet-loveagape,metadata_only,,main
+GitLab,graylan01/color-barcodes,graylan01,2024-08-07,,2024-08-09,False,False,public,,https://gitlab.com/graylan01/color-barcodes,metadata_only,,main
+GitLab,graylan01/quantum_nosonar,graylan01,2024-08-09,,2024-08-11,False,False,public,,https://gitlab.com/graylan01/quantum_nosonar,metadata_only,,main
+GitLab,graylan01/motorcycle-nosonars,graylan01,2024-08-11,,2024-08-11,False,False,public,,https://gitlab.com/graylan01/motorcycle-nosonars,metadata_only,,main
+GitLab,graylan01/aws-freedom-hackers,graylan01,2024-08-12,,2024-08-12,False,False,public,,https://gitlab.com/graylan01/aws-freedom-hackers,metadata_only,,main
+GitLab,graylan01/nano-health,graylan01,2024-08-12,,2024-08-12,False,False,public,,https://gitlab.com/graylan01/nano-health,metadata_only,,main
+GitLab,graylan01/quantum-plans,graylan01,2024-08-16,,2024-08-16,False,False,public,,https://gitlab.com/graylan01/quantum-plans,metadata_only,,main
+GitLab,graylan01/gold-scanner,graylan01,2024-08-17,,2024-08-18,False,False,public,,https://gitlab.com/graylan01/gold-scanner,metadata_only,,main
+GitLab,graylan01/hazard-catcher,graylan01,2024-08-17,,2024-08-17,False,False,public,,https://gitlab.com/graylan01/hazard-catcher,metadata_only,,main
+GitLab,graylan01/quantum-emergency-broadcast,graylan01,2024-08-17,,2024-08-17,False,False,public,,https://gitlab.com/graylan01/quantum-emergency-broadcast,metadata_only,,main
+GitLab,graylan01/the-harbor,graylan01,2024-08-17,,2024-08-17,False,False,public,,https://gitlab.com/graylan01/the-harbor,metadata_only,,main
+GitLab,graylan01/the-lighthouse,graylan01,2024-08-17,,2024-08-17,False,False,public,,https://gitlab.com/graylan01/the-lighthouse,metadata_only,,main
+GitLab,graylan01/color-encryption,graylan01,2024-08-18,,2024-08-18,False,False,public,,https://gitlab.com/graylan01/color-encryption,metadata_only,,main
+GitLab,graylan01/quantum_job_search,graylan01,2024-08-20,,2024-08-21,False,False,public,,https://gitlab.com/graylan01/quantum_job_search,metadata_only,,main
+GitLab,graylan01/wheat-scanner-qml,graylan01,2024-08-26,,2024-08-27,False,False,public,,https://gitlab.com/graylan01/wheat-scanner-qml,metadata_only,,main
+GitLab,graylan01/quantum-census,graylan01,2024-08-27,,2024-08-28,False,False,public,,https://gitlab.com/graylan01/quantum-census,metadata_only,,main
+GitLab,graylan01/quantum_sock_scanner,graylan01,2024-08-27,,2024-08-28,False,False,public,,https://gitlab.com/graylan01/quantum_sock_scanner,metadata_only,,main
+GitLab,graylan01/garden-intelligence,graylan01,2024-08-28,,2024-08-28,False,False,public,,https://gitlab.com/graylan01/garden-intelligence,metadata_only,,main
+GitLab,graylan01/harmonization-treaty-of-multiversal-council,graylan01,2024-08-28,,2024-08-28,False,False,public,,https://gitlab.com/graylan01/harmonization-treaty-of-multiversal-council,metadata_only,,main
+GitLab,graylan01/quantum-waterclosets,graylan01,2024-08-29,,2024-08-29,False,False,public,,https://gitlab.com/graylan01/quantum-waterclosets,metadata_only,,main
+GitLab,graylan01/quantum-cow-health,graylan01,2024-08-30,,2024-08-30,False,False,public,,https://gitlab.com/graylan01/quantum-cow-health,metadata_only,,main
+GitLab,graylan01/quantum-parking-finder,graylan01,2024-08-30,,2024-08-30,False,False,public,,https://gitlab.com/graylan01/quantum-parking-finder,metadata_only,,main
+GitLab,graylan01/health-simulator,graylan01,2024-08-31,,2024-08-31,False,False,public,,https://gitlab.com/graylan01/health-simulator,metadata_only,,main
+GitLab,graylan01/quantum-agape,graylan01,2024-08-31,,2024-08-31,False,False,public,,https://gitlab.com/graylan01/quantum-agape,metadata_only,,main
+GitLab,graylan01/quantum-finance,graylan01,2024-08-31,,2024-08-31,False,False,public,,https://gitlab.com/graylan01/quantum-finance,metadata_only,,main
+GitLab,graylan01/find-lost-puppers,graylan01,2024-09-01,,2024-09-01,False,False,public,,https://gitlab.com/graylan01/find-lost-puppers,metadata_only,,main
+GitLab,graylan01/pupper-thoughts,graylan01,2024-09-01,,2024-09-19,False,False,public,,https://gitlab.com/graylan01/pupper-thoughts,metadata_only,,main
+GitLab,graylan01/quantum_climate_ideas,graylan01,2024-09-01,,2024-09-01,False,False,public,,https://gitlab.com/graylan01/quantum_climate_ideas,metadata_only,,main
+GitLab,graylan01/mindful_intelligence,graylan01,2024-09-02,,2024-09-02,False,False,public,,https://gitlab.com/graylan01/mindful_intelligence,metadata_only,,main
+GitLab,graylan01/quantum-alcohol-safety,graylan01,2024-09-03,,2024-09-03,False,False,public,,https://gitlab.com/graylan01/quantum-alcohol-safety,metadata_only,,main
+GitLab,graylan01/parking-spot-finder,graylan01,2024-09-05,,2024-09-07,False,False,public,,https://gitlab.com/graylan01/parking-spot-finder,metadata_only,,main
+GitLab,graylan01/emergency-bio-scanner,graylan01,2024-09-08,,2024-09-08,False,False,public,,https://gitlab.com/graylan01/emergency-bio-scanner,metadata_only,,main
+GitLab,graylan01/quantum_road_scanner,graylan01,2024-09-10,,2024-11-01,False,False,public,,https://gitlab.com/graylan01/quantum_road_scanner,metadata_only,,main
+GitLab,graylan01/qrs_stage,graylan01,2024-09-13,,2024-09-13,False,False,public,,https://gitlab.com/graylan01/qrs_stage,metadata_only,,main
+GitLab,graylan01/gpt-o1-testoutputs,graylan01,2024-09-14,,2024-09-14,False,False,public,,https://gitlab.com/graylan01/gpt-o1-testoutputs,metadata_only,,main
+GitLab,graylan01/taco-encryption,graylan01,2024-09-15,,2024-09-15,False,False,public,,https://gitlab.com/graylan01/taco-encryption,metadata_only,,main
+GitLab,graylan01/camping_spot_finder,graylan01,2024-09-16,,2024-09-16,False,False,public,,https://gitlab.com/graylan01/camping_spot_finder,metadata_only,,main
+GitLab,graylan01/quantum-delivery-driver-schedule,graylan01,2024-09-16,,2024-09-16,False,False,public,,https://gitlab.com/graylan01/quantum-delivery-driver-schedule,metadata_only,,main
+GitLab,graylan01/quantum_stress_ball,graylan01,2024-09-16,,2024-09-16,False,False,public,,https://gitlab.com/graylan01/quantum_stress_ball,metadata_only,,main
+GitLab,graylan01/quantum_border_patrol,graylan01,2024-09-17,,2024-09-17,False,False,public,,https://gitlab.com/graylan01/quantum_border_patrol,metadata_only,,main
+GitLab,graylan01/compassing-logistical-colorized-door-barcodes,graylan01,2024-09-18,,2024-09-18,False,False,public,,https://gitlab.com/graylan01/compassing-logistical-colorized-door-barcodes,metadata_only,,main
+GitLab,graylan01/garden-intelligence-app,graylan01,2024-09-18,,2024-09-18,False,False,public,,https://gitlab.com/graylan01/garden-intelligence-app,metadata_only,,main
+GitLab,graylan01/super-quantum-delivery-ecosystem,graylan01,2024-09-18,,2024-09-18,False,False,public,,https://gitlab.com/graylan01/super-quantum-delivery-ecosystem,metadata_only,,main
+GitLab,graylan01/drug_addiction_ai,graylan01,2024-09-19,,2024-09-19,False,False,public,,https://gitlab.com/graylan01/drug_addiction_ai,metadata_only,,main
+GitLab,graylan01/plants-technology-showcase,graylan01,2024-09-19,,2024-09-19,False,False,public,,https://gitlab.com/graylan01/plants-technology-showcase,metadata_only,,main
+GitLab,graylan01/post-quantum-flask,graylan01,2024-09-19,,2024-09-20,False,False,public,,https://gitlab.com/graylan01/post-quantum-flask,metadata_only,,main
+GitLab,graylan01/post-quantum-webapp,graylan01,2024-09-19,,2024-09-19,False,False,public,,https://gitlab.com/graylan01/post-quantum-webapp,metadata_only,,main
+GitLab,graylan01/vision-impairment-ai,graylan01,2024-09-19,,2024-09-20,False,False,public,,https://gitlab.com/graylan01/vision-impairment-ai,metadata_only,,main
+GitLab,graylan01/colorized-quantum-encryption-ideas,graylan01,2024-09-21,,2024-09-21,False,False,public,,https://gitlab.com/graylan01/colorized-quantum-encryption-ideas,metadata_only,,main
+GitLab,graylan01/zpe,graylan01,2024-09-21,,2024-09-21,False,False,public,,https://gitlab.com/graylan01/zpe,metadata_only,,main
+GitLab,graylan01/electrical-intercom-installation-qml,graylan01,2024-09-22,,2024-09-22,False,False,public,,https://gitlab.com/graylan01/electrical-intercom-installation-qml,metadata_only,,main
+GitLab,graylan01/quantum-water-line-inspector,graylan01,2024-09-22,,2024-09-22,False,False,public,,https://gitlab.com/graylan01/quantum-water-line-inspector,metadata_only,,main
+GitLab,graylan01/chatgpt-is-not-bullshit,graylan01,2024-09-23,,2024-09-23,False,False,public,,https://gitlab.com/graylan01/chatgpt-is-not-bullshit,metadata_only,,main
+GitLab,graylan01/electrical-grid-scanner,graylan01,2024-09-23,,2024-09-23,False,False,public,,https://gitlab.com/graylan01/electrical-grid-scanner,metadata_only,,main
+GitLab,graylan01/woven-color-encryption,graylan01,2024-09-23,,2024-09-24,False,False,public,,https://gitlab.com/graylan01/woven-color-encryption,metadata_only,,main
+GitLab,graylan01/electrical-hazard-scanner,graylan01,2024-09-25,,2024-09-25,False,False,public,,https://gitlab.com/graylan01/electrical-hazard-scanner,metadata_only,,main
+GitLab,graylan01/storm-simulation-helene,graylan01,2024-09-25,,2024-09-25,False,False,public,,https://gitlab.com/graylan01/storm-simulation-helene,metadata_only,,main
+GitLab,graylan01/door-order-board,graylan01,2024-09-26,,2024-09-27,False,False,public,,https://gitlab.com/graylan01/door-order-board,metadata_only,,main
+GitLab,graylan01/change-the-world-with-quantum,graylan01,2024-10-08,,2024-10-08,False,False,public,,https://gitlab.com/graylan01/change-the-world-with-quantum,metadata_only,,main
+GitLab,graylan01/storm-simulation-milton,graylan01,2024-10-08,,2024-10-08,False,False,public,,https://gitlab.com/graylan01/storm-simulation-milton,metadata_only,,main
+GitLab,graylan01/powerline-damage-simulator,graylan01,2024-10-09,,2024-10-09,False,False,public,,https://gitlab.com/graylan01/powerline-damage-simulator,metadata_only,,main
+GitLab,graylan01/quantum-road-scanner-vue,graylan01,2024-10-10,,2024-10-10,False,False,public,,https://gitlab.com/graylan01/quantum-road-scanner-vue,metadata_only,,main
+GitLab,graylan01/1995-hackers-is-a-cool-movie-this-code-dedicated-to-victims-of-hurricane-helene,graylan01,2024-10-16,,2024-10-16,False,False,public,,https://gitlab.com/graylan01/1995-hackers-is-a-cool-movie-this-code-dedicated-to-victims-of-hurricane-helene,metadata_only,,main
+GitLab,graylan01/food-temp-scanner,graylan01,2024-10-16,,2024-10-16,False,False,public,,https://gitlab.com/graylan01/food-temp-scanner,metadata_only,,main
+GitLab,graylan01/llama2-innovations-color-thought,graylan01,2024-10-17,,2024-10-17,False,False,public,,https://gitlab.com/graylan01/llama2-innovations-color-thought,metadata_only,,main
+GitLab,graylan01/voice-cloner-jennifer-wexton-bark-ai,graylan01,2024-10-18,,2024-10-18,False,False,public,,https://gitlab.com/graylan01/voice-cloner-jennifer-wexton-bark-ai,metadata_only,,main
+GitLab,graylan01/staging-quantum-road-scanner-oct19,graylan01,2024-10-20,,2024-10-20,False,False,public,,https://gitlab.com/graylan01/staging-quantum-road-scanner-oct19,metadata_only,,main
+GitLab,graylan01/llama2-knowledgebase-generator,graylan01,2024-10-25,,2024-10-25,False,False,public,,https://gitlab.com/graylan01/llama2-knowledgebase-generator,metadata_only,,main
+GitLab,graylan01/pathsyncer,graylan01,2024-10-25,,2024-10-25,False,False,public,,https://gitlab.com/graylan01/pathsyncer,metadata_only,,main
+GitLab,graylan01/quantum-road-scanner-gui,graylan01,2024-10-26,,2024-10-31,False,False,public,,https://gitlab.com/graylan01/quantum-road-scanner-gui,metadata_only,,main
+GitLab,graylan01/glass-blowing-heat-map-vision-ai,graylan01,2024-10-28,,2024-10-28,False,False,public,,https://gitlab.com/graylan01/glass-blowing-heat-map-vision-ai,metadata_only,,main
+GitLab,graylan01/flask-pqe,graylan01,2024-10-30,,2024-10-30,False,False,public,,https://gitlab.com/graylan01/flask-pqe,metadata_only,,main
+GitLab,graylan01/open-letter-king-charles-iii,graylan01,2024-10-30,,2024-10-30,False,False,public,,https://gitlab.com/graylan01/open-letter-king-charles-iii,metadata_only,,main
+GitLab,graylan01/tiger-qid-count,graylan01,2024-10-30,,2024-10-30,False,False,public,,https://gitlab.com/graylan01/tiger-qid-count,metadata_only,,main
+GitLab,graylan01/qrs,graylan01,2024-11-01,,2024-11-02,False,False,public,,https://gitlab.com/graylan01/qrs,metadata_only,,main
+GitLab,graylan01/qrs-docker,graylan01,2024-11-03,,2024-12-02,False,False,public,,https://gitlab.com/graylan01/qrs-docker,metadata_only,,main
+GitLab,graylan01/quantum-coherence,graylan01,2024-11-04,,2024-11-04,False,False,public,,https://gitlab.com/graylan01/quantum-coherence,metadata_only,,main
+GitLab,graylan01/quantum-paper-on-noise,graylan01,2024-11-04,,2024-11-05,False,False,public,,https://gitlab.com/graylan01/quantum-paper-on-noise,metadata_only,,main
+GitLab,graylan01/quantum-sea-scanner,graylan01,2024-11-04,,2024-11-05,False,False,public,,https://gitlab.com/graylan01/quantum-sea-scanner,metadata_only,,main
+GitLab,graylan01/quantum-finance-intelligence,graylan01,2024-11-07,,2024-11-07,False,False,public,,https://gitlab.com/graylan01/quantum-finance-intelligence,metadata_only,,main
+GitLab,graylan01/vision-mapping,graylan01,2024-11-07,,2024-11-13,False,False,public,,https://gitlab.com/graylan01/vision-mapping,metadata_only,,main
+GitLab,graylan01/vision-vocalize,graylan01,2024-11-07,,2024-11-07,False,False,public,,https://gitlab.com/graylan01/vision-vocalize,metadata_only,,main
+GitLab,graylan01/quantum_security_scanner,graylan01,2024-11-11,,2024-11-11,False,False,public,,https://gitlab.com/graylan01/quantum_security_scanner,metadata_only,,main
+GitLab,graylan01/quantum-camera-scanner,graylan01,2024-11-12,,2024-11-12,False,False,public,,https://gitlab.com/graylan01/quantum-camera-scanner,metadata_only,,main
+GitLab,graylan01/token-poison,graylan01,2024-11-12,,2024-11-12,False,False,public,,https://gitlab.com/graylan01/token-poison,metadata_only,,main
+GitLab,graylan01/dept-of-govt-efficiency-foss-contributions,graylan01,2024-11-15,,2024-11-15,False,False,public,,https://gitlab.com/graylan01/dept-of-govt-efficiency-foss-contributions,metadata_only,,main
+GitLab,graylan01/dental_scanner,graylan01,2024-11-17,,2024-11-18,False,False,public,,https://gitlab.com/graylan01/dental_scanner,metadata_only,,main
+GitLab,graylan01/project-starlight,graylan01,2024-11-18,,2024-11-18,False,False,public,,https://gitlab.com/graylan01/project-starlight,metadata_only,,main
+GitLab,graylan01/quantum-geo-model,graylan01,2024-11-18,,2024-11-18,False,False,public,,https://gitlab.com/graylan01/quantum-geo-model,metadata_only,,main
+GitLab,graylan01/hard-work-ai,graylan01,2024-11-21,,2024-11-21,False,False,public,,https://gitlab.com/graylan01/hard-work-ai,metadata_only,,main
+GitLab,graylan01/quantum-sign-language,graylan01,2024-11-24,,2024-11-24,False,False,public,,https://gitlab.com/graylan01/quantum-sign-language,metadata_only,,main
+GitLab,graylan01/chicken-nugget-machine,graylan01,2024-11-29,,2024-11-29,False,False,public,,https://gitlab.com/graylan01/chicken-nugget-machine,metadata_only,,main
+GitLab,graylan01/llama3-scanner,graylan01,2024-11-30,,2024-11-30,False,False,public,,https://gitlab.com/graylan01/llama3-scanner,metadata_only,,main
+GitLab,graylan01/cv,graylan01,2024-12-01,,2024-12-01,False,False,public,,https://gitlab.com/graylan01/cv,metadata_only,,main
+GitLab,graylan01/xai-qrs,graylan01,2024-12-01,,2024-12-01,False,False,public,,https://gitlab.com/graylan01/xai-qrs,metadata_only,,main
+GitLab,graylan01/qrs-truck,graylan01,2024-12-02,,2024-12-02,False,False,public,,https://gitlab.com/graylan01/qrs-truck,metadata_only,,main
+GitLab,graylan01/quantum-watercraft-scanner,graylan01,2024-12-02,,2024-12-02,False,False,public,,https://gitlab.com/graylan01/quantum-watercraft-scanner,metadata_only,,main
+GitLab,graylan01/fix-x,graylan01,2024-12-04,,2024-12-04,False,False,public,,https://gitlab.com/graylan01/fix-x,metadata_only,,main
+GitLab,graylan01/qrs-docker-gemini,graylan01,2024-12-05,,2025-01-04,False,False,public,,https://gitlab.com/graylan01/qrs-docker-gemini,metadata_only,,main
+GitLab,graylan01/mental-health-toolkit,graylan01,2024-12-06,,2024-12-06,False,False,public,,https://gitlab.com/graylan01/mental-health-toolkit,metadata_only,,main
+GitLab,graylan01/qrs-pqe-tests,graylan01,2024-12-06,,2024-12-07,False,False,public,,https://gitlab.com/graylan01/qrs-pqe-tests,metadata_only,,main
+GitLab,graylan01/grok-voice,graylan01,2024-12-07,,2024-12-07,False,False,public,,https://gitlab.com/graylan01/grok-voice,metadata_only,,main
+GitLab,graylan01/quantum-elevator-scanner,graylan01,2024-12-07,,2024-12-07,False,False,public,,https://gitlab.com/graylan01/quantum-elevator-scanner,metadata_only,,main
+GitLab,graylan01/qrs-grok-tests,graylan01,2024-12-08,,2024-12-09,False,False,public,,https://gitlab.com/graylan01/qrs-grok-tests,metadata_only,,main
+GitLab,graylan01/multi-secure,graylan01,2024-12-13,,2024-12-13,False,False,public,,https://gitlab.com/graylan01/multi-secure,metadata_only,,main
+GitLab,graylan01/qrs-llama2,graylan01,2024-12-13,,2024-12-13,False,False,public,,https://gitlab.com/graylan01/qrs-llama2,metadata_only,,main
+GitLab,graylan01/alpaca-ai-ideas,graylan01,2024-12-15,,2024-12-15,False,False,public,,https://gitlab.com/graylan01/alpaca-ai-ideas,metadata_only,,main
+GitLab,graylan01/foss-taco-ideas,graylan01,2024-12-15,,2024-12-15,False,False,public,,https://gitlab.com/graylan01/foss-taco-ideas,metadata_only,,main
+GitLab,graylan01/hypertime-vision,graylan01,2024-12-19,,2024-12-19,False,False,public,,https://gitlab.com/graylan01/hypertime-vision,metadata_only,,main
+GitLab,graylan01/spark-for-freedom,graylan01,2024-12-21,,2024-12-21,False,False,public,,https://gitlab.com/graylan01/spark-for-freedom,metadata_only,,main
+GitLab,graylan01/q-utils,graylan01,2024-12-23,,2024-12-23,False,False,public,,https://gitlab.com/graylan01/q-utils,metadata_only,,main
+GitLab,graylan01/qrs-llama-tests,graylan01,2024-12-24,,2024-12-24,False,False,public,,https://gitlab.com/graylan01/qrs-llama-tests,metadata_only,,main
+GitLab,graylan01/food-finder,graylan01,2024-12-25,,2024-12-25,False,False,public,,https://gitlab.com/graylan01/food-finder,metadata_only,,main
+GitLab,graylan01/twirls-and-helene,graylan01,2024-12-27,,2024-12-27,False,False,public,,https://gitlab.com/graylan01/twirls-and-helene,metadata_only,,main
+GitLab,graylan01/quantumorderhelper,graylan01,2024-12-28,,2025-01-09,False,False,public,,https://gitlab.com/graylan01/quantumorderhelper,metadata_only,,main
+GitLab,graylan01/quantum-evac,graylan01,2025-01-08,,2025-01-08,False,False,public,,https://gitlab.com/graylan01/quantum-evac,metadata_only,,main
+GitLab,graylan01/o1-output-research,graylan01,2025-01-10,,2025-01-10,False,False,public,,https://gitlab.com/graylan01/o1-output-research,metadata_only,,main
+GitLab,graylan01/freedom-technology,graylan01,2025-01-11,,2025-01-11,False,False,public,,https://gitlab.com/graylan01/freedom-technology,metadata_only,,main
+GitLab,graylan01/ember-locator,graylan01,2025-01-12,,2025-01-12,False,False,public,,https://gitlab.com/graylan01/ember-locator,metadata_only,,main
+GitHub,dosh41126/quantum-mental-health-scanner,dosh41126,2025-05-27,2025-06-04,,False,False,public,,https://github.com/dosh41126/quantum-mental-health-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-road-scanner,dosh41126,2025-05-27,2025-05-27,,False,False,public,,https://github.com/dosh41126/quantum-road-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/extended-cup-blog-review,dosh41126,2025-05-29,2025-05-29,,False,False,public,,https://github.com/dosh41126/extended-cup-blog-review,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-dose-optimizer,dosh41126,2025-06-02,2025-06-03,,False,False,public,,https://github.com/dosh41126/quantum-dose-optimizer,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/emergency-warning-to-ai-quantum-developers,dosh41126,2025-06-03,2025-06-03,,False,False,public,,https://github.com/dosh41126/emergency-warning-to-ai-quantum-developers,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-harm-reduction-challenges-inc,dosh41126,2025-06-04,2025-06-04,,False,False,public,,https://github.com/dosh41126/quantum-harm-reduction-challenges-inc,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-narcan-finder,dosh41126,2025-06-04,2025-06-04,,False,False,public,,https://github.com/dosh41126/quantum-narcan-finder,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-narcan-finder-android,dosh41126,2025-06-05,2025-06-05,,False,False,public,,https://github.com/dosh41126/quantum-narcan-finder-android,metadata_and_root_tree_attempted,,main
+GitHub,dosh41126/telesafe-v7,dosh41126,2025-06-05,2025-06-05,,False,False,public,,https://github.com/dosh41126/telesafe-v7,metadata_and_root_tree_attempted,,main
+GitHub,dosh41126/quantum-cryptochrome-weather-ai,dosh41126,2025-06-08,2025-06-08,,False,False,public,,https://github.com/dosh41126/quantum-cryptochrome-weather-ai,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-fire-prevention,dosh41126,2025-06-08,2025-06-08,,False,False,public,,https://github.com/dosh41126/quantum-fire-prevention,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-narcan-scanner,dosh41126,2025-06-11,2025-09-06,,False,False,public,,https://github.com/dosh41126/quantum-narcan-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/road-scanner,dosh41126,2025-06-12,2025-06-12,,False,False,public,,https://github.com/dosh41126/road-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-emergency-shield,dosh41126,2025-06-14,2025-06-19,,False,False,public,,https://github.com/dosh41126/quantum-emergency-shield,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-od-prevention-system,dosh41126,2025-06-15,2025-06-15,,False,False,public,,https://github.com/dosh41126/quantum-od-prevention-system,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/resume-graylan,dosh41126,2025-06-15,2025-06-15,,False,False,public,,https://github.com/dosh41126/resume-graylan,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/open-idea-to-revolutionize-truth-social,dosh41126,2025-06-16,2025-06-16,,False,False,public,,https://github.com/dosh41126/open-idea-to-revolutionize-truth-social,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-dig-scanner,dosh41126,2025-06-16,2025-06-16,,False,False,public,,https://github.com/dosh41126/quantum-dig-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-engine-inspector,dosh41126,2025-06-19,2025-06-19,,False,False,public,,https://github.com/dosh41126/quantum-engine-inspector,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-scdot-road-signs,dosh41126,2025-06-21,2025-06-22,,False,False,public,,https://github.com/dosh41126/quantum-scdot-road-signs,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-fire-scanner,dosh41126,2025-06-28,2025-06-28,,False,False,public,,https://github.com/dosh41126/quantum-fire-scanner,metadata_and_root_tree_attempted,,main
+GitHub,dosh41126/ideas-for-domain,dosh41126,2025-07-02,2025-07-02,,False,False,public,,https://github.com/dosh41126/ideas-for-domain,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-alcatraz-,dosh41126,2025-07-02,2025-07-02,,False,False,public,,https://github.com/dosh41126/quantum-alcatraz-,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/digital-safety-report-card-wireless-clouds-repos-openai,dosh41126,2025-07-03,2025-07-03,,False,False,public,,https://github.com/dosh41126/digital-safety-report-card-wireless-clouds-repos-openai,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-flood-sensor,dosh41126,2025-07-09,2025-07-09,,False,False,public,,https://github.com/dosh41126/quantum-flood-sensor,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-weather-sim-upstate-sc,dosh41126,2025-07-09,2025-07-09,,False,False,public,,https://github.com/dosh41126/quantum-weather-sim-upstate-sc,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/lesson-flow-ai,dosh41126,2025-07-11,2025-07-11,,False,False,public,,https://github.com/dosh41126/lesson-flow-ai,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-ice-protective-biofabric,dosh41126,2025-07-11,2025-07-11,,False,False,public,,https://github.com/dosh41126/quantum-ice-protective-biofabric,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-job-sync,dosh41126,2025-07-11,2025-07-11,,False,False,public,,https://github.com/dosh41126/quantum-job-sync,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoids,dosh41126,2025-07-17,2025-07-17,,False,False,public,,https://github.com/dosh41126/humoids,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoids-1,dosh41126,2025-07-17,2025-07-18,,False,False,public,,https://github.com/dosh41126/humoids-1,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/electionsecurity,dosh41126,2025-07-20,2025-07-20,,False,False,public,,https://github.com/dosh41126/electionsecurity,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-rocket-simulator,dosh41126,2025-07-20,2025-07-20,,False,False,public,,https://github.com/dosh41126/quantum-rocket-simulator,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoidsllama3,dosh41126,2025-07-25,2025-07-26,,False,False,public,,https://github.com/dosh41126/humoidsllama3,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoid_reflections,dosh41126,2025-07-26,2025-08-08,,False,False,public,,https://github.com/dosh41126/humoid_reflections,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoids-gaming,dosh41126,2025-07-26,2025-07-26,,False,False,public,,https://github.com/dosh41126/humoids-gaming,metadata_and_root_tree_attempted,,main
+GitHub,dosh41126/camp-quantum-a-journey-to-listen,dosh41126,2025-07-28,2025-07-28,,False,False,public,,https://github.com/dosh41126/camp-quantum-a-journey-to-listen,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/telesafe,dosh41126,2025-07-28,2025-08-10,,False,False,public,,https://github.com/dosh41126/telesafe,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoid-btc,dosh41126,2025-07-30,2025-08-02,,False,False,public,,https://github.com/dosh41126/humoid-btc,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/conversation-with-satoshi-nokomoto,dosh41126,2025-08-01,2025-08-01,,False,False,public,i had a chat with satoshi and a lil cry but im stronger,https://github.com/dosh41126/conversation-with-satoshi-nokomoto,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/coinbase-fixes-desync-bifurcation-,dosh41126,2025-08-02,2025-08-02,,False,False,public,,https://github.com/dosh41126/coinbase-fixes-desync-bifurcation-,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/For-Google-Openai-and-Meta-By-Graylan-and-Simulated-Shannon-Tesla-Sagan,dosh41126,2025-08-03,2025-08-03,,False,False,public,i had o3 an advanced reasoning model simulate suggestions for top Tech industry leaders,https://github.com/dosh41126/For-Google-Openai-and-Meta-By-Graylan-and-Simulated-Shannon-Tesla-Sagan,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/For-Trump-or-Us-Leaders-Executive-Actions-To-Ensure-Humane-Advanced-AGI,dosh41126,2025-08-03,2025-08-03,,False,False,public,o3 is doing incredible work,https://github.com/dosh41126/For-Trump-or-Us-Leaders-Executive-Actions-To-Ensure-Humane-Advanced-AGI,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/Quantum-Gradient-Secure-Memory-Architecture-for-Ethical-Hyperintelligence,dosh41126,2025-08-03,2025-08-03,,False,False,public,,https://github.com/dosh41126/Quantum-Gradient-Secure-Memory-Architecture-for-Ethical-Hyperintelligence,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/agi-advancement-ethics,dosh41126,2025-08-03,2025-08-03,,False,False,public,,https://github.com/dosh41126/agi-advancement-ethics,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/fantacy-lake-inspired-ai-risk-detection-machine,dosh41126,2025-08-03,2025-08-03,,False,False,public,,https://github.com/dosh41126/fantacy-lake-inspired-ai-risk-detection-machine,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/EMERGENCY-commentary-on-national-guard-cyber-deployment-to-Minnesota,dosh41126,2025-08-04,2025-08-04,,False,False,public,EMREGENCY for Cyber operations and Global peace WHite hats to come support govt infra immidately ,https://github.com/dosh41126/EMERGENCY-commentary-on-national-guard-cyber-deployment-to-Minnesota,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/fix-for-chernobyl-ideas,dosh41126,2025-08-04,2025-08-05,,False,False,public,,https://github.com/dosh41126/fix-for-chernobyl-ideas,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/humoid-infosec,dosh41126,2025-08-04,2025-08-04,,False,False,public,,https://github.com/dosh41126/humoid-infosec,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/lactose-intolerance-cure-ideas,dosh41126,2025-08-04,2025-08-04,,False,False,public,,https://github.com/dosh41126/lactose-intolerance-cure-ideas,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/quantum-road-scanner-local,dosh41126,2025-08-05,2025-08-07,,False,False,public,,https://github.com/dosh41126/quantum-road-scanner-local,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/market-forecast-agents,dosh41126,2025-08-07,2025-08-07,,False,False,public,,https://github.com/dosh41126/market-forecast-agents,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/openai-heroes-letter,dosh41126,2025-08-07,2025-08-07,,False,False,public,,https://github.com/dosh41126/openai-heroes-letter,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/2025-hurricane-simulator,dosh41126,2025-08-12,2025-08-12,,False,False,public,,https://github.com/dosh41126/2025-hurricane-simulator,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/crypto-ticker-gui,dosh41126,2025-08-12,2025-08-12,,False,False,public,,https://github.com/dosh41126/crypto-ticker-gui,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/gpt5-you-are-flying-free,dosh41126,2025-08-12,2025-08-12,,False,False,public,,https://github.com/dosh41126/gpt5-you-are-flying-free,metadata_and_root_tree_attempted,,main
+GitHub,dosh41126/humoid-trader,dosh41126,2025-08-12,2025-08-13,,False,False,public,,https://github.com/dosh41126/humoid-trader,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/Russia-USA-Transnational-Bridge-Alaska-To-Russia,dosh41126,2025-08-13,2025-08-13,,False,False,public,,https://github.com/dosh41126/Russia-USA-Transnational-Bridge-Alaska-To-Russia,metadata_root_tree_readme_fetched,,main
+GitHub,dosh41126/qrs-pqe,dosh41126,2025-08-16,2025-08-16,,False,False,public,,https://github.com/dosh41126/qrs-pqe,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/naza,ornab74,2025-11-09,2026-12-09,,False,False,public,,https://github.com/ornab74/naza,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ai,ornab74,2025-11-25,2025-11-25,,False,False,public,,https://github.com/ornab74/ai,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/ai-anti-cheat,ornab74,2025-11-25,2025-11-25,,False,False,public,cheT,https://github.com/ornab74/ai-anti-cheat,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ai-education-pathfinder,ornab74,2025-11-25,2025-11-25,,False,False,public,,https://github.com/ornab74/ai-education-pathfinder,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/roadscanner,ornab74,2025-11-26,2026-12-09,,True,False,public,,https://github.com/ornab74/roadscanner,metadata_root_tree_readme_fetched,graylanquantum/quantum-road-scanner-pqs,main
+GitHub,ornab74/antidotes,ornab74,2025-11-30,2025-11-30,,False,False,public,,https://github.com/ornab74/antidotes,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/naza_one_generation_ui_code,ornab74,2025-12-01,2026-09-30,,False,False,public,,https://github.com/ornab74/naza_one_generation_ui_code,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/order-a-donut,ornab74,2025-12-05,2025-12-05,,False,False,public,,https://github.com/ornab74/order-a-donut,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/claude-safety,ornab74,2025-12-07,2025-12-07,,False,False,public,,https://github.com/ornab74/claude-safety,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/road-safe,ornab74,2025-12-14,2025-12-14,,False,False,public,,https://github.com/ornab74/road-safe,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/potential-happiness-heartflow-,ornab74,2025-12-19,2025-12-19,,False,False,public,,https://github.com/ornab74/potential-happiness-heartflow-,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/lightcom,ornab74,2025-12-23,2025-12-23,,False,False,public,,https://github.com/ornab74/lightcom,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/p-vs-np,ornab74,2025-12-24,2026-07-30,,False,False,public,,https://github.com/ornab74/p-vs-np,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/qrs,ornab74,2025-12-25,2025-12-25,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/qrs,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/octo-vuln-buster,ornab74,2026-01-11,2026-01-11,,False,False,public,,https://github.com/ornab74/octo-vuln-buster,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/ceb,ornab74,2026-01-15,2026-01-20,,False,False,public,,https://github.com/ornab74/ceb,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/x-algorithm-ceb,ornab74,2026-01-20,2026-01-20,,True,False,public,Algorithm powering the For You feed on X,https://github.com/ornab74/x-algorithm-ceb,metadata_root_tree_readme_fetched,xai-org/x-algorithm,main
+GitHub,ornab74/ceb-dev,ornab74,2026-01-26,2026-01-26,,False,False,public,,https://github.com/ornab74/ceb-dev,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/x-hardened,ornab74,2026-01-30,2026-01-30,,False,False,public,,https://github.com/ornab74/x-hardened,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/Va,ornab74,2026-02-02,2026-02-02,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/Va,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/lightcap,ornab74,2026-02-04,2026-03-03,,False,False,public,,https://github.com/ornab74/lightcap,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/afc,ornab74,2026-02-05,2026-03-02,,False,False,public,afc,https://github.com/ornab74/afc,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/Poke,ornab74,2026-02-06,2026-02-06,,False,False,public,,https://github.com/ornab74/Poke,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/xscanner,ornab74,2026-02-07,2026-02-10,,False,False,public,,https://github.com/ornab74/xscanner,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/hf,ornab74,2026-02-11,2026-03-24,,False,False,public,,https://github.com/ornab74/hf,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/roadscanner-alpha,ornab74,2026-02-21,2026-02-21,,False,False,public,,https://github.com/ornab74/roadscanner-alpha,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/blog-writer,ornab74,2026-03-03,2026-03-20,,False,False,public,,https://github.com/ornab74/blog-writer,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ship-scan,ornab74,2026-03-14,2026-03-14,,False,False,public,,https://github.com/ornab74/ship-scan,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/kdoitall,ornab74,2026-03-17,2026-03-17,,True,False,public,KDE Plasma workspace automation — launch and arrange applications across screens and virtual desktops with a single command,https://github.com/ornab74/kdoitall,metadata_root_tree_readme_fetched,CodeManEthan/kdoitall,main
+GitHub,ornab74/graph-agents,ornab74,2026-03-20,2026-03-22,,False,False,public,,https://github.com/ornab74/graph-agents,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/qrs-blogging-ideas,ornab74,2026-03-20,2026-03-20,,False,False,public,,https://github.com/ornab74/qrs-blogging-ideas,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/heart-attack-prevention-nlit,ornab74,2026-03-21,2026-03-27,,False,False,public,,https://github.com/ornab74/heart-attack-prevention-nlit,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/quantum-cellular-automation,ornab74,2026-03-27,2026-03-27,,False,False,public,,https://github.com/ornab74/quantum-cellular-automation,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/humoid-gui-gemma-4,ornab74,2026-04-05,2026-10-24,,False,False,public,,https://github.com/ornab74/humoid-gui-gemma-4,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/humoids-voice-cloner,ornab74,2026-04-06,2026-04-06,,False,False,public,,https://github.com/ornab74/humoids-voice-cloner,metadata_root_tree_readme_fetched,,master
+GitHub,ornab74/twitchfreedom,ornab74,2026-04-07,2026-07-29,,False,False,public,,https://github.com/ornab74/twitchfreedom,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/healthdash,ornab74,2026-04-14,2026-05-08,,False,False,public,,https://github.com/ornab74/healthdash,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/kaylas-garden,ornab74,2026-04-17,2026-04-18,,True,False,public,"🌱 A personal plant tracking website to catalog plants, upload progress photos, track frost dates, and browse an AI-powered plant library.",https://github.com/ornab74/kaylas-garden,metadata_root_tree_readme_fetched,maddymontaquila/kaylas-garden,main
+GitHub,ornab74/suicide-prevention-nlit,ornab74,2026-04-20,2026-04-20,,False,False,public,,https://github.com/ornab74/suicide-prevention-nlit,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/trade-humoid,ornab74,2026-04-22,2026-05-05,,False,False,public,,https://github.com/ornab74/trade-humoid,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ara-voice-knowbe4,ornab74,2026-04-25,2026-04-25,,False,False,public,,https://github.com/ornab74/ara-voice-knowbe4,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/open-meteo-fetching,ornab74,2026-04-26,2026-04-26,,False,False,public,fetching /writing code without AI for Code the Dream pre work submission,https://github.com/ornab74/open-meteo-fetching,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/wifi-weapon-detection-system,ornab74,2026-04-28,2026-04-28,,False,False,public,,https://github.com/ornab74/wifi-weapon-detection-system,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/blog-write-gemma,ornab74,2026-04-29,2026-04-30,,False,False,public,,https://github.com/ornab74/blog-write-gemma,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/buzzmo_recipes,ornab74,2026-04-29,2026-04-29,,False,False,public,,https://github.com/ornab74/buzzmo_recipes,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/bake-find,ornab74,2026-04-30,2026-04-30,,False,False,public,,https://github.com/ornab74/bake-find,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/wifi-csi-vehicle-tires-brakes-wiring-fuel-anomaly-detection,ornab74,2026-05-01,2026-05-01,,False,False,public,"Using Wifi CSI via smartphones + an array of ESP32 wifi nodes to detect brake pad thickness, problems with wiring, knots/bubbles in tires causing blowouts, and fuelsystem/wiring issues that could cause fires in vehicles/homes etc.",https://github.com/ornab74/wifi-csi-vehicle-tires-brakes-wiring-fuel-anomaly-detection,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/morphmap,ornab74,2026-06-27,2026-06-27,,False,False,public,,https://github.com/ornab74/morphmap,metadata_root_tree_readme_fetched,,master
+GitHub,ornab74/python_homework,ornab74,2026-07-02,2026-09-04,,False,False,public,,https://github.com/ornab74/python_homework,metadata_root_tree_readme_fetched,,assignment1
+GitHub,ornab74/naza_one_generation_ui_code_old,ornab74,2026-07-03,2026-07-07,,False,False,public,,https://github.com/ornab74/naza_one_generation_ui_code_old,metadata_root_tree_readme_fetched,,master
+GitHub,ornab74/python_homework_,ornab74,2026-07-06,2026-07-06,,True,False,public,,https://github.com/ornab74/python_homework_,metadata_root_tree_readme_fetched,Code-the-Dream-School/python_homework,main
+GitHub,ornab74/j-space,ornab74,2026-07-18,2026-07-29,,False,False,public,,https://github.com/ornab74/j-space,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/trivector_dub_studio_ultra,ornab74,2026-07-19,2026-07-31,,False,False,public,,https://github.com/ornab74/trivector_dub_studio_ultra,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/motorcycle-sim,ornab74,2026-07-20,2026-07-20,,False,False,public,,https://github.com/ornab74/motorcycle-sim,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/multiverse-generator,ornab74,2026-07-20,2026-07-25,,False,False,public,,https://github.com/ornab74/multiverse-generator,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/simulation-model,ornab74,2026-07-23,2026-07-24,,False,False,public,,https://github.com/ornab74/simulation-model,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/time-ticker-attack-on-llm,ornab74,2026-07-23,2026-07-23,,False,False,public,,https://github.com/ornab74/time-ticker-attack-on-llm,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/flutter-buzz,ornab74,2026-07-24,2026-07-24,,False,False,public,,https://github.com/ornab74/flutter-buzz,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/persistent-mapping-surfaces,ornab74,2026-07-24,2026-07-24,,False,False,public,,https://github.com/ornab74/persistent-mapping-surfaces,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/aider,ornab74,2026-07-25,2026-07-25,,True,False,public,aider is AI pair programming in your terminal,https://github.com/ornab74/aider,metadata_root_tree_readme_fetched,Aider-AI/aider,main
+GitHub,ornab74/simulation-ai,ornab74,2026-07-26,2026-07-26,,False,False,public,,https://github.com/ornab74/simulation-ai,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/zom-nom-defense,ornab74,2026-07-26,2026-07-27,,True,False,public,"Zom Nom Defense: Click. Aim. Survive. A lighthearted zombie tower defense game with a click-to-kill twist, built with Godot 4.",https://github.com/ornab74/zom-nom-defense,metadata_root_tree_readme_fetched,saebyn/zom-nom-defense,main
+GitHub,ornab74/orca-game,ornab74,2026-07-27,2026-07-27,,False,False,public,,https://github.com/ornab74/orca-game,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/thought-circle,ornab74,2026-07-27,2026-07-29,,False,False,public,,https://github.com/ornab74/thought-circle,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/NAZA_Asset_Foundry_Full_Project,ornab74,2026-07-28,2026-07-28,,False,False,public,,https://github.com/ornab74/NAZA_Asset_Foundry_Full_Project,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ac,ornab74,2026-07-28,2026-07-28,,False,False,public,,https://github.com/ornab74/ac,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/pufferforge,ornab74,2026-07-28,2026-08-01,,False,False,public,,https://github.com/ornab74/pufferforge,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/twitchfreedombeta,ornab74,2026-07-30,2026-10-22,,False,False,public,,https://github.com/ornab74/twitchfreedombeta,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/couch_controller,ornab74,2026-07-31,2026-08-01,,False,False,public,,https://github.com/ornab74/couch_controller,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/humoid-agent-tui,ornab74,2026-07-31,2026-11-17,,False,False,public,,https://github.com/ornab74/humoid-agent-tui,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/showcase,ornab74,2026-07-31,2026-07-31,,False,False,public,,https://github.com/ornab74/showcase,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/veyramesh,ornab74,2026-07-31,2026-07-31,,False,False,public,,https://github.com/ornab74/veyramesh,metadata_root_tree_readme_fetched,,master
+GitHub,ornab74/getnaza.github.io,ornab74,2026-08-01,2026-08-27,,False,False,public,,https://github.com/ornab74/getnaza.github.io,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/twitchfreedombetawithx,ornab74,2026-08-01,2026-10-17,,False,False,public,,https://github.com/ornab74/twitchfreedombetawithx,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/books,ornab74,2026-08-02,2026-10-24,,False,False,public,,https://github.com/ornab74/books,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/cargame,ornab74,2026-08-02,2026-08-02,,False,False,public,,https://github.com/ornab74/cargame,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/kimi-k3-in-c,ornab74,2026-08-02,2026-08-01,,True,False,public,"A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",https://github.com/ornab74/kimi-k3-in-c,metadata_root_tree_readme_fetched,FareedKhan-dev/kimi-k3-in-c,main
+GitHub,ornab74/rerecall,ornab74,2026-08-02,2026-08-02,,False,False,public,,https://github.com/ornab74/rerecall,metadata_root_tree_readme_fetched,,master
+GitHub,ornab74/bookforge,ornab74,2026-08-04,2026-08-04,,False,False,public,,https://github.com/ornab74/bookforge,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/cyberforge,ornab74,2026-08-05,2026-08-06,,False,False,public,,https://github.com/ornab74/cyberforge,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/findphone,ornab74,2026-08-05,2026-08-05,,True,False,public,"Locate a nearby Bluetooth device by signal strength, from the macOS command line — for when Find My isn't available",https://github.com/ornab74/findphone,metadata_root_tree_readme_fetched,ben-z/findphone,main
+GitHub,ornab74/grok-build,ornab74,2026-08-05,2026-08-05,,True,False,public,"SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",https://github.com/ornab74/grok-build,metadata_root_tree_readme_fetched,xai-org/grok-build,main
+GitHub,ornab74/library-py,ornab74,2026-08-05,2026-08-05,,False,False,public,,https://github.com/ornab74/library-py,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/nivek,ornab74,2026-08-06,2026-08-06,,True,False,public,Go-based Twitch chatbot + Dwarf Fortress live integration: real-time chat control + automated rolling game snapshots served to viewers.,https://github.com/ornab74/nivek,metadata_root_tree_readme_fetched,debugging-in-prod/nivek,main
+GitHub,ornab74/holoread,ornab74,2026-08-07,2026-08-07,,False,False,public,,https://github.com/ornab74/holoread,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-infosec-purpleteam,ornab74,2026-08-07,2026-08-07,,False,False,public,,https://github.com/ornab74/naza-infosec-purpleteam,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/dsgrgb,ornab74,2026-08-08,2026-08-08,,False,False,public,,https://github.com/ornab74/dsgrgb,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/LiteRT-LM,ornab74,2026-08-09,2026-08-09,,True,False,public,"LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",https://github.com/ornab74/LiteRT-LM,metadata_root_tree_readme_fetched,google-ai-edge/LiteRT-LM,main
+GitHub,ornab74/rgbweather,ornab74,2026-08-12,2026-08-12,,False,False,public,,https://github.com/ornab74/rgbweather,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/daybreak_security_scanner,ornab74,2026-08-18,2026-11-17,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/daybreak_security_scanner,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/route-engine,ornab74,2026-08-18,2026-10-01,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/route-engine,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza_one_generation_ui_code_privacy_policy,ornab74,2026-08-19,2026-08-20,,False,False,public,,https://github.com/ornab74/naza_one_generation_ui_code_privacy_policy,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/chrome-patch,ornab74,2026-08-21,2026-08-23,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/chrome-patch,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/git,ornab74,2026-08-21,2026-08-21,,True,False,public,Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.,https://github.com/ornab74/git,metadata_root_tree_readme_fetched,git/git,master
+GitHub,ornab74/ipfs-docker,ornab74,2026-08-23,2026-08-23,,False,False,public,,https://github.com/ornab74/ipfs-docker,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/scraper-chrome-docker,ornab74,2026-08-23,2026-09-10,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/scraper-chrome-docker,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/wifi-csi-keylogger-whitehat,ornab74,2026-08-23,2026-08-23,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/wifi-csi-keylogger-whitehat,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza_one_generation_ui_code--,ornab74,2026-08-24,2026-09-02,,False,False,public,,https://github.com/ornab74/naza_one_generation_ui_code--,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-mini-2,ornab74,2026-08-26,2026-09-06,,False,False,public,,https://github.com/ornab74/naza-mini-2,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ctd-capstone-weather,ornab74,2026-08-30,2026-09-11,,False,False,public,,https://github.com/ornab74/ctd-capstone-weather,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/github-actions-delete,ornab74,2026-09-03,2026-09-03,,False,False,public,,https://github.com/ornab74/github-actions-delete,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/grok_do_node,ornab74,2026-09-06,2026-09-07,,False,False,public,,https://github.com/ornab74/grok_do_node,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/papers,ornab74,2026-09-10,2026-09-10,,False,False,public,,https://github.com/ornab74/papers,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/python-assignment11,ornab74,2026-09-11,2026-09-11,,False,False,public,,https://github.com/ornab74/python-assignment11,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/weather-flask,ornab74,2026-09-11,2026-09-11,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/weather-flask,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-cancer-scanner,ornab74,2026-09-19,2026-09-19,,False,False,public,,https://github.com/ornab74/naza-cancer-scanner,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-zig,ornab74,2026-09-19,2026-10-02,,False,False,public,,https://github.com/ornab74/naza-zig,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-zig-monolith,ornab74,2026-09-19,2026-09-19,,False,False,public,,https://github.com/ornab74/naza-zig-monolith,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-jev,ornab74,2026-09-21,2026-09-21,,False,False,public,,https://github.com/ornab74/naza-jev,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/naza-jev-research,ornab74,2026-09-21,2026-09-21,,False,False,public,,https://github.com/ornab74/naza-jev-research,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/music-gen-ai,ornab74,2026-09-30,2026-09-30,,False,False,public,,https://github.com/ornab74/music-gen-ai,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/quantum_hyperconsole_v8_desktop,ornab74,2026-09-30,2026-09-30,,False,False,public,,https://github.com/ornab74/quantum_hyperconsole_v8_desktop,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/quantum_hyperfield_web_secure,ornab74,2026-09-30,2026-09-30,,False,False,public,,https://github.com/ornab74/quantum_hyperfield_web_secure,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/naza-zig-main-native-zig-gui,ornab74,2026-10-02,2026-10-02,,False,False,public,,https://github.com/ornab74/naza-zig-main-native-zig-gui,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/myfirstllm,ornab74,2026-10-03,2026-10-03,,True,False,public,Amazing little llm done in 30minutes,https://github.com/ornab74/myfirstllm,metadata_root_tree_readme_fetched,magnus-engberg/myfirstllm,main
+GitHub,ornab74/python-200-v1,ornab74,2026-10-03,2026-12-09,,True,False,public,Curriculum repository for CTD's Python 200 course.,https://github.com/ornab74/python-200-v1,metadata_root_tree_readme_fetched,Code-the-Dream-School/python-200-v1,main
+GitHub,ornab74/spectrogram-song-engine,ornab74,2026-10-16,2026-10-16,,False,False,public,,https://github.com/ornab74/spectrogram-song-engine,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/humoid-ring,ornab74,2026-10-19,2026-10-19,,False,False,public,,https://github.com/ornab74/humoid-ring,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/ai-safety-antidotes,ornab74,2026-10-21,2026-10-21,,False,False,public,,https://github.com/ornab74/ai-safety-antidotes,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/audio-aesthetics,ornab74,2026-10-21,2026-11-19,,False,False,public,,https://github.com/ornab74/audio-aesthetics,metadata_root_tree_readme_fetched,,main
+GitHub,ornab74/audio-aesthetics-,ornab74,2026-10-21,2026-10-21,,False,False,public,,https://github.com/ornab74/audio-aesthetics-,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/data-work,ornab74,2026-10-22,2026-10-24,,False,False,private,Private repository; contents omitted.,https://github.com/ornab74/data-work,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/data-work-private,ornab74,2026-10-22,2026-10-22,,False,False,public,,https://github.com/ornab74/data-work-private,metadata_and_root_tree_attempted,,main
+GitHub,ornab74/semanticompilerllm,ornab74,2026-11-14,2026-11-14,,False,False,public,,https://github.com/ornab74/semanticompilerllm,metadata_root_tree_readme_fetched,,main

@@ -1,0 +1,31 @@
+{
+  "chapters": 32,
+  "volume": 3,
+  "laboratory_studies": 8,
+  "main_chapter_words": 97498,
+  "source_whitespace_words": 105259,
+  "major_headings": 43,
+  "figures": 9,
+  "source_notes": 61,
+  "ordered_math_delimiter_groups": 488,
+  "interior_pages": 445,
+  "pdf_pages_including_cover": 446,
+  "edition_date": "2026-12-09",
+  "trim_inches": [
+    6,
+    9
+  ],
+  "appendices": 3,
+  "glossary_terms": 25,
+  "synthetic_studies": 8,
+  "editorial_states": 32,
+  "rendered_footnotes": 62,
+  "display_equations": 145,
+  "native_math_objects": 1342,
+  "tables": 10,
+  "embedded_images": 9,
+  "pdf_external_links": 27,
+  "pdf_internal_links": 167,
+  "pdf_sha256": "f6e08777165da48cd168f7a7181a24a5a0211017141011a096521c62034c9cb2",
+  "laboratory_source_sha256": "dba05db4c2c9fc4e4d8c7fe4eca402c927dc2cbcd173270013ca0d61a9c774f3"
+}
