@@ -1,0 +1,1268 @@
+{
+  "schema": "naza.companion.results.v1",
+  "edition_date": "2026-12-09",
+  "policy": {
+    "continuation_release": {
+      "complete_A_only": {
+        "new_reserve": [
+          2,
+          1
+        ],
+        "released": [
+          3,
+          2
+        ],
+        "status": "accepted",
+        "support": [
+          "A"
+        ],
+        "time": 1
+      },
+      "original_reserve": [
+        5,
+        3
+      ],
+      "partial_A_detected": {
+        "attempt_status": "infeasible",
+        "attempted_reserve": [
+          2,
+          1
+        ],
+        "complete_report_time": 2,
+        "retained_reserve": [
+          5,
+          3
+        ],
+        "retained_status": "accepted",
+        "support": [
+          "A",
+          "AB"
+        ],
+        "time": 1
+      },
+      "scope": "Conditional finite continuation checks; evidence truth and atomic release are separate premises."
+    },
+    "diagnostic": [
+      {
+        "case": "known_mode_one_stage",
+        "feasible_compute": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "horizon": 1,
+        "inconclusive_report": false,
+        "initial_modes": [
+          "L"
+        ],
+        "minimum_compute": 2
+      },
+      {
+        "case": "unknown_one_stage",
+        "feasible_compute": [
+          4,
+          5,
+          6
+        ],
+        "horizon": 1,
+        "inconclusive_report": false,
+        "initial_modes": [
+          "L",
+          "R"
+        ],
+        "minimum_compute": 4
+      },
+      {
+        "case": "unknown_reliable_two_stage",
+        "feasible_compute": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "horizon": 2,
+        "inconclusive_report": false,
+        "initial_modes": [
+          "L",
+          "R"
+        ],
+        "minimum_compute": 3
+      },
+      {
+        "case": "unknown_inconclusive_two_stage",
+        "feasible_compute": [
+          4,
+          5,
+          6
+        ],
+        "horizon": 2,
+        "inconclusive_report": true,
+        "initial_modes": [
+          "L",
+          "R"
+        ],
+        "minimum_compute": 4
+      }
+    ],
+    "edition_date": "2026-12-09",
+    "grid_verdicts": 343,
+    "invalid_policy_checks": [
+      {
+        "case": "wrong_model_binding",
+        "check": {
+          "path": [],
+          "reason": "model digest does not match the complete supplied model",
+          "remaining": 2,
+          "stats": {
+            "budget_exhausted": false,
+            "horizon": 2,
+            "max_nodes": 100000,
+            "max_work_units": 12800000,
+            "model_states": 13,
+            "model_transition_pairs": 19,
+            "nodes": 0,
+            "transition_pairs_checked": 0,
+            "work_units": 0
+          },
+          "status": "rejected",
+          "support": [
+            "L:3",
+            "R:3"
+          ]
+        }
+      },
+      {
+        "case": "premature_terminal",
+        "check": {
+          "path": [],
+          "reason": "terminal node occurs before the fixed horizon",
+          "remaining": 2,
+          "stats": {
+            "budget_exhausted": false,
+            "horizon": 2,
+            "max_nodes": 100000,
+            "max_work_units": 12800000,
+            "model_states": 13,
+            "model_transition_pairs": 19,
+            "nodes": 1,
+            "transition_pairs_checked": 0,
+            "work_units": 3
+          },
+          "status": "rejected",
+          "support": [
+            "L:3",
+            "R:3"
+          ]
+        }
+      },
+      {
+        "case": "missing_possible_observation",
+        "check": {
+          "missing_count": 1,
+          "missing_observations": [
+            "diagnosis:L"
+          ],
+          "path": [],
+          "reason": "observation branches must cover exactly the model's possible observations",
+          "remaining": 2,
+          "stats": {
+            "budget_exhausted": false,
+            "horizon": 2,
+            "max_nodes": 100000,
+            "max_work_units": 12800000,
+            "model_states": 13,
+            "model_transition_pairs": 19,
+            "nodes": 1,
+            "transition_pairs_checked": 2,
+            "work_units": 8
+          },
+          "status": "rejected",
+          "support": [
+            "L:3",
+            "R:3"
+          ],
+          "unexpected_count": 0,
+          "unexpected_observations": []
+        }
+      },
+      {
+        "case": "hidden_mode_specific_choice",
+        "check": {
+          "path": [
+            {
+              "action": "repair_L",
+              "observation": "failed"
+            }
+          ],
+          "reason": "an unsafe state is reachable",
+          "remaining": 1,
+          "stats": {
+            "budget_exhausted": false,
+            "horizon": 2,
+            "max_nodes": 100000,
+            "max_work_units": 12800000,
+            "model_states": 13,
+            "model_transition_pairs": 19,
+            "nodes": 4,
+            "transition_pairs_checked": 3,
+            "work_units": 19
+          },
+          "status": "rejected",
+          "support": [
+            "unsafe"
+          ],
+          "unsafe_state": "unsafe"
+        }
+      }
+    ],
+    "inventory": {
+      "hidden_horizon": 1,
+      "hidden_support": [
+        3,
+        6
+      ],
+      "hidden_verdict": "infeasible",
+      "winning_sets": [
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    "lark_frontiers": [
+      {
+        "deadline": 9,
+        "feasible_pairs": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "joint_incidents": true,
+        "minimal_reserves": [
+          [
+            5,
+            3
+          ]
+        ],
+        "report_time": 1
+      },
+      {
+        "deadline": 9,
+        "feasible_pairs": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "joint_incidents": true,
+        "minimal_reserves": [
+          [
+            5,
+            3
+          ]
+        ],
+        "report_time": 2
+      },
+      {
+        "deadline": 9,
+        "feasible_pairs": [],
+        "joint_incidents": true,
+        "minimal_reserves": [],
+        "report_time": 3
+      },
+      {
+        "deadline": 9,
+        "feasible_pairs": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "joint_incidents": false,
+        "minimal_reserves": [
+          [
+            3,
+            2
+          ]
+        ],
+        "report_time": 1
+      },
+      {
+        "deadline": 9,
+        "feasible_pairs": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "joint_incidents": false,
+        "minimal_reserves": [
+          [
+            3,
+            2
+          ]
+        ],
+        "report_time": 2
+      },
+      {
+        "deadline": 9,
+        "feasible_pairs": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "joint_incidents": false,
+        "minimal_reserves": [
+          [
+            3,
+            2
+          ]
+        ],
+        "report_time": 3
+      }
+    ],
+    "limitations": [
+      "These results concern the enumerated synthetic models and declared macro semantics.",
+      "No host measurements, network deployment, physical entropy estimate, or future prediction is performed.",
+      "A checker verdict does not establish model truth, authority custody, or external effect enforcement."
+    ],
+    "method": "Exact deterministic finite search with a separately implemented policy checker.",
+    "schema": "naza.experiments.v1"
+  },
+  "ledger": {
+    "edition_date": "2026-12-09",
+    "exploration": {
+      "accepted_transitions": 5814,
+      "attempted_transitions": 11760,
+      "command_alphabet": [
+        {
+          "cost": [
+            1,
+            0
+          ],
+          "name": "prepare:A",
+          "operation": "A",
+          "reserve": [
+            2,
+            1
+          ]
+        },
+        {
+          "cost": [
+            1,
+            1
+          ],
+          "name": "prepare:B",
+          "operation": "B",
+          "reserve": [
+            1,
+            0
+          ]
+        },
+        {
+          "effect": "different-effect",
+          "name": "prepare:A_conflict",
+          "operation": "A"
+        },
+        {
+          "name": "commit:A",
+          "operation": "A"
+        },
+        {
+          "name": "commit:B",
+          "operation": "B"
+        },
+        {
+          "name": "timeout:A",
+          "operation": "A"
+        },
+        {
+          "name": "timeout:B",
+          "operation": "B"
+        },
+        {
+          "name": "cancel:A",
+          "operation": "A"
+        },
+        {
+          "name": "cancel:B",
+          "operation": "B"
+        },
+        {
+          "name": "retry:A",
+          "operation": "A"
+        },
+        {
+          "name": "retry:B",
+          "operation": "B"
+        },
+        {
+          "name": "settle:A",
+          "obligation_discharged": true,
+          "operation": "A",
+          "used": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "settle:B",
+          "obligation_discharged": true,
+          "operation": "B",
+          "used": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "reduce:A_validated",
+          "premise": "externally validated continuation at current owner context",
+          "reserve": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "reduce:A_unvalidated",
+          "premise": "external validation absent; command must reject",
+          "reserve": [
+            1,
+            1
+          ]
+        },
+        {
+          "name": "clock:1",
+          "to": 1
+        },
+        {
+          "name": "clock:3",
+          "to": 3
+        },
+        {
+          "name": "generation:18",
+          "to": 18
+        },
+        {
+          "digest": "fixture-v2",
+          "name": "model:revision1",
+          "revision": 1
+        },
+        {
+          "name": "restart:current",
+          "premise": "complete current checkpoint retained"
+        },
+        {
+          "name": "restore:initial_with_floors",
+          "premise": "initial checkpoint with current clock/generation/revision/sequence floors"
+        }
+      ],
+      "command_count": 21,
+      "completed_depth": 5,
+      "counterexample": null,
+      "counterexample_found": false,
+      "duplicate_states_pruned": 4510,
+      "expanded_states": 560,
+      "explored_states": 1305,
+      "initial_capacity": [
+        4,
+        2
+      ],
+      "invariants_checked": [
+        "nonnegative typed balances",
+        "spent plus all outstanding holds does not exceed capacity",
+        "spent agrees with retained ordinary effects and settled recovery usage",
+        "at most one ordinary effect per operation identity",
+        "permanent cancellation tombstones",
+        "rejected commands leave state unchanged",
+        "timeouts and current-checkpoint restarts preserve all state",
+        "spent resources and retained effect counts never decrease",
+        "reserve reductions retain an explicit external-validation premise"
+      ],
+      "limit_reason": null,
+      "limits": {
+        "maximum_attempted_transitions": 1000000,
+        "maximum_supported_depth": 6,
+        "maximum_unique_states": 100000
+      },
+      "max_depth_reached": 5,
+      "new_states_by_minimum_depth": [
+        1,
+        9,
+        43,
+        143,
+        364,
+        745
+      ],
+      "prepare_context": {
+        "generation": 17,
+        "model_digest": "fixture",
+        "model_revision": 0,
+        "valid_until": 2
+      },
+      "rejected_transitions": 5946,
+      "requested_depth": 5,
+      "schema": "naza.ledger.exploration.v1",
+      "scope": "Finite deterministic sequential specification with trusted external continuation/discharge premises and intact retained checkpoints; not a distributed, durable-storage, or physical-policy proof.",
+      "state_deduplication": "BFS over canonical complete snapshots, including sequence, times, payloads, reductions, effects, and cancellation tombstones",
+      "status": "completed"
+    },
+    "final_balance": {
+      "capacity": [
+        8,
+        4
+      ],
+      "clock": 4,
+      "free": [
+        3,
+        2
+      ],
+      "generation": 17,
+      "held": [
+        0,
+        0
+      ],
+      "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+      "model_revision": 0,
+      "operation_count": 1,
+      "sequence": 6,
+      "spent": [
+        5,
+        2
+      ],
+      "states": {
+        "canceled": 0,
+        "committed": 0,
+        "prepared": 0,
+        "settled": 1
+      },
+      "total_effects": 1
+    },
+    "negative_checks": [
+      {
+        "case": "prepare_after_terminal_cancel",
+        "reason": "terminal cancellation forbids this identity",
+        "state_unchanged": true,
+        "status": "rejected"
+      },
+      {
+        "case": "commit_after_terminal_cancel",
+        "reason": "terminal cancellation excludes later commitment",
+        "state_unchanged": true,
+        "status": "rejected"
+      },
+      {
+        "case": "stale_generation_new_commit",
+        "reason": "stale or future authority generation",
+        "state_unchanged": true,
+        "status": "rejected"
+      },
+      {
+        "case": "different_payload_same_identity",
+        "reason": "conflicting payload under an existing identity",
+        "state_unchanged": true,
+        "status": "rejected"
+      },
+      {
+        "case": "older_snapshot_below_retained_sequence_floor",
+        "reason": "snapshot is older than a retained acceptance floor",
+        "status": "rejected"
+      }
+    ],
+    "original_certificate_status": "accepted",
+    "original_model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+    "partial_A_release": {
+      "candidate_status": "infeasible",
+      "reason": "AB remains a possible incident.",
+      "release_called": false
+    },
+    "schema": "naza.ledger.experiments.v1",
+    "scope": [
+      "Sequential in-memory specification and synthetic report fixtures.",
+      "No durable storage, concurrency, physical actuator, or authority service is implemented.",
+      "A digest binds data; the explicit evidence and discharge premises are not established by hashing.",
+      "Consumption is recorded at settlement; intermediate recovery expenditure needs an extended transition model."
+    ],
+    "timeline": [
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "initial",
+        "free": [
+          8,
+          4
+        ],
+        "generation": 17,
+        "held": [
+          0,
+          0
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 0,
+        "sequence": 0,
+        "spent": [
+          0,
+          0
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 0,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 0
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "prepared",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          8,
+          4
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 1,
+        "spent": [
+          0,
+          0
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 0,
+          "prepared": 1,
+          "settled": 0
+        },
+        "total_effects": 0
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "committed",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          5,
+          3
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 2,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "reply_lost",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          5,
+          3
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 2,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "same_identity_retry",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          5,
+          3
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 2,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 0,
+        "event": "retained_snapshot_restart",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          5,
+          3
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 2,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 1,
+        "event": "complete_A_only_report",
+        "free": [
+          0,
+          0
+        ],
+        "generation": 17,
+        "held": [
+          5,
+          3
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 3,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 1,
+        "event": "checked_A_continuation_release",
+        "free": [
+          3,
+          2
+        ],
+        "generation": 17,
+        "held": [
+          2,
+          1
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 4,
+        "spent": [
+          3,
+          1
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 1,
+          "prepared": 0,
+          "settled": 0
+        },
+        "total_effects": 1
+      },
+      {
+        "capacity": [
+          8,
+          4
+        ],
+        "clock": 4,
+        "event": "A_repair_and_terminal_settlement",
+        "free": [
+          3,
+          2
+        ],
+        "generation": 17,
+        "held": [
+          0,
+          0
+        ],
+        "model_digest": "6a0c81d8ae7ef41be573caa52048e8113acebf28ebdaae31e422c230a25e0a32",
+        "model_revision": 0,
+        "operation_count": 1,
+        "sequence": 6,
+        "spent": [
+          5,
+          2
+        ],
+        "states": {
+          "canceled": 0,
+          "committed": 0,
+          "prepared": 0,
+          "settled": 1
+        },
+        "total_effects": 1
+      }
+    ]
+  },
+  "validation": {
+    "schema": "naza.validation.v1",
+    "edition_date": "2026-12-09",
+    "python_version": "3.12.16",
+    "python_implementation": "CPython",
+    "successful": true,
+    "tests_run": 56,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "test_modules": {
+      "test_cli": 8,
+      "test_game": 25,
+      "test_ledger": 23
+    },
+    "test_ids": [
+      "test_cli.CliTests.test_cli_runtime_has_no_third_party_dependency",
+      "test_cli.CliTests.test_depth_two_ledger_adapter_records_checked_release_and_single_effect",
+      "test_cli.CliTests.test_duplicate_json_keys_are_invalid_with_exit_two",
+      "test_cli.CliTests.test_nonfinite_json_is_invalid_with_exit_two",
+      "test_cli.CliTests.test_packaged_examples_are_created_without_external_execution",
+      "test_cli.CliTests.test_solve_artifacts_round_trip_through_independent_check",
+      "test_cli.CliTests.test_wrong_model_binding_rejects_with_exit_one",
+      "test_cli.CliTests.test_zero_budget_is_unresolved_with_exit_three_and_no_witness",
+      "test_game.BudgetTests.test_exponential_witness_is_bounded_before_serialization",
+      "test_game.BudgetTests.test_invalid_budgets_raise",
+      "test_game.BudgetTests.test_work_budget_bounds_large_support_even_at_one_node",
+      "test_game.BudgetTests.test_zero_and_insufficient_node_budgets_are_unresolved",
+      "test_game.CertificateTests.test_checker_works_when_solver_is_disabled",
+      "test_game.CertificateTests.test_cyclic_policy_is_rejected",
+      "test_game.CertificateTests.test_false_clairvoyance_cannot_split_an_unknown_report",
+      "test_game.CertificateTests.test_header_is_bound_to_model_initial_and_horizon",
+      "test_game.CertificateTests.test_illegal_common_action_is_rejected",
+      "test_game.CertificateTests.test_initial_list_must_be_sorted_exactly",
+      "test_game.CertificateTests.test_missing_and_invented_observation_branches_are_rejected",
+      "test_game.CertificateTests.test_non_goal_terminal_and_unsafe_intermediate_are_rejected",
+      "test_game.CertificateTests.test_terminal_and_node_shapes_are_strict",
+      "test_game.ModelValidationTests.test_canonical_digest_is_independent_of_dictionary_insertion_order",
+      "test_game.ModelValidationTests.test_empty_action_dictionary_is_valid_and_not_vacuously_winning",
+      "test_game.ModelValidationTests.test_metadata_cycles_depth_and_large_integers_are_bounded",
+      "test_game.ModelValidationTests.test_rejects_schema_and_nonempty_relation_failures",
+      "test_game.SemanticSolverTests.test_adversarial_successors_are_universal_not_hopeful",
+      "test_game.SemanticSolverTests.test_book_inventory_winning_sets_are_exact",
+      "test_game.SemanticSolverTests.test_duplicate_pairs_do_not_create_observation_branches",
+      "test_game.SemanticSolverTests.test_fixed_terminal_goal_is_not_implicitly_absorbing",
+      "test_game.SemanticSolverTests.test_hidden_inventory_is_not_the_union_of_individual_policies",
+      "test_game.SemanticSolverTests.test_independently_enumerated_blind_games",
+      "test_game.SemanticSolverTests.test_observation_timing_controls_repair_choice",
+      "test_game.SemanticSolverTests.test_safety_applies_to_initial_intermediate_and_terminal_states",
+      "test_ledger.LedgerExplorationTests.test_bounded_result_has_honest_counts_and_scope",
+      "test_ledger.LedgerExplorationTests.test_budget_exhaustion_is_unresolved_and_counts_reached_successors",
+      "test_ledger.LedgerExplorationTests.test_depth_bounds_are_explicit",
+      "test_ledger.LedgerExplorationTests.test_depth_zero_reports_no_executed_commands",
+      "test_ledger.LedgerSemanticsTests.test_cancel_cannot_refund_an_effect_that_already_committed",
+      "test_ledger.LedgerSemanticsTests.test_commit_deadline_is_inclusive_and_history_queries_do_not_recommit",
+      "test_ledger.LedgerSemanticsTests.test_competing_reservations_cannot_both_spend_one_observed_balance",
+      "test_ledger.LedgerSemanticsTests.test_duplicate_preparation_is_one_hold_and_payload_cannot_change",
+      "test_ledger.LedgerSemanticsTests.test_generation_change_does_not_prove_existing_recovery_feasible",
+      "test_ledger.LedgerSemanticsTests.test_generation_change_fences_new_commit_but_preserves_the_hold",
+      "test_ledger.LedgerSemanticsTests.test_input_types_reject_boolean_counts_negative_resources_and_bad_vectors",
+      "test_ledger.LedgerSemanticsTests.test_lark_accounting_retains_liability_until_terminal_settlement",
+      "test_ledger.LedgerSemanticsTests.test_model_digest_and_revision_are_both_commit_bindings",
+      "test_ledger.LedgerSemanticsTests.test_monotone_owner_fields_cannot_be_rolled_back_by_commands",
+      "test_ledger.LedgerSemanticsTests.test_reduce_reserve_is_a_release_not_unrecorded_recovery_spending",
+      "test_ledger.LedgerSemanticsTests.test_reduce_reserve_requires_the_external_premise_and_current_context",
+      "test_ledger.LedgerSemanticsTests.test_retained_floor_rejects_rollback_even_without_clock_change",
+      "test_ledger.LedgerSemanticsTests.test_settlement_needs_discharge_and_cannot_exceed_retained_backing",
+      "test_ledger.LedgerSemanticsTests.test_small_reference_machine_over_625_command_words",
+      "test_ledger.LedgerSemanticsTests.test_snapshot_round_trip_retains_all_states_and_detaches_returned_data",
+      "test_ledger.LedgerSemanticsTests.test_snapshot_validation_rejects_inconsistent_effects_and_accounting",
+      "test_ledger.LedgerSemanticsTests.test_terminal_cancel_can_precede_the_first_delayed_prepare",
+      "test_ledger.LedgerSemanticsTests.test_timeout_and_expiry_do_not_release_a_prepared_hold"
+    ],
+    "scope": "Executed local semantic and interface tests; no independent external certification or general implementation proof."
+  },
+  "report": {
+    "font_fallback": false,
+    "schema": "naza.report.build.v1",
+    "page_count": 54,
+    "manuscript_whitespace_words": 15414,
+    "pdf_text_characters": 116749,
+    "unique_math_images": 71,
+    "python_version": "3.12.16",
+    "matplotlib_version": "3.10.8",
+    "figure_count": 4,
+    "pdf_sha256": "5571abb73f8e1a0e85303cf0b54f70f13ea0daa9c145ea571c6024b5e9741fdb"
+  }
+}
