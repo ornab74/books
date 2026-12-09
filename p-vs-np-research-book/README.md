@@ -22,7 +22,7 @@ finite verifiers, and the remaining open proof obligations.
 The PDF is a **critical archival/source edition**: 20 authored front-matter
 pages introduce the problem, mathematical methods, proof obligations and
 research conclusions; the remaining 380 pages preserve all substantive source
-notes and a maximal curated set of complete Python verifier listings, with soft wrapping for a 6-by-9-inch print
+notes and a maximal curated set of complete Python verifier listings, with soft wrapping for an 8.5-by-11-inch academic print
 layout. It is a scholarly compendium and reproducible technical reader, not a
 claim that 400 pages of wholly new prose were written from scratch.
 

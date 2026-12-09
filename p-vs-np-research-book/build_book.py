@@ -26,8 +26,9 @@ SOURCE = HERE / "source"
 PAGES = 400
 FRONT = 20
 BODY = PAGES - FRONT
-SIZE = (432, 648)                    # 6 x 9 inch book trim
-LEFT, RIGHT = 46, 389
+SIZE = (612, 792)                    # US Letter academic research volume
+SHIFT = SIZE[1]-648
+LEFT, RIGHT = 54, 558
 TEXT_WIDTH = RIGHT - LEFT
 INK = colors.HexColor("#192B37")
 ACCENT = colors.HexColor("#17677A")
@@ -251,8 +252,9 @@ def choose_layout(entries, f):
     ]
     rank={name:i for i,name in enumerate(priority)}
     scripts.sort(key=lambda item:(rank.get(item[1].name,100),item[1].name))
-    candidates = [(8.7,10.55,44),(8.4,10.15,46),
-                  (8.1,9.85,48),(7.8,9.55,49)]
+    candidates = [(9.3,11.2,52),(9.0,10.9,55),
+                  (8.7,10.55,57),(8.4,10.15,60),
+                  (8.1,9.85,62),(7.8,9.55,64)]
     # First maximize *substantive* code included at reasonable size, then
     # choose the largest font for that number of full listings.
     all_files=notes+scripts
@@ -304,7 +306,7 @@ def base_page(c, number, label, f, dark=False):
         c.drawString(LEFT,44,"THE BOUNDARY OF A PROOF  /  RESEARCH EDITION")
         c.drawRightString(RIGHT,44,f"{number:03d} / 400")
         c.setFont(f["Sans"],7.5)
-        c.drawString(LEFT,615, label[:76])
+        c.drawString(LEFT,615+SHIFT, label[:76])
 
 
 def fitting(c, value, font, initial, width, x, y, color):
@@ -318,11 +320,11 @@ def fitting(c, value, font, initial, width, x, y, color):
 
 def page_text(c, number, heading, paragraphs, f):
     base_page(c,number,"INTRODUCTION / READER'S GUIDE",f)
-    fitting(c,heading,f["BodyBold"],17,TEXT_WIDTH,LEFT,573,INK)
+    fitting(c,heading,f["BodyBold"],17,TEXT_WIDTH,LEFT,573+SHIFT,INK)
     c.setStrokeColor(ACCENT)
     c.setLineWidth(1.6)
-    c.line(LEFT,558,RIGHT,558)
-    y=532
+    c.line(LEFT,558+SHIFT,RIGHT,558+SHIFT)
+    y=532+SHIFT
     font = f["Body"]
     size = 10.6
     leading = 15.6
@@ -399,8 +401,8 @@ def contents(c, f, entries, slots):
         number=17+index
         base_page(c,number,"CONTENTS / SOURCE CHAPTERS",f)
         fitting(c,"CONTENTS  "+str(index+1)+" / 4",
-                f["BodyBold"],19,TEXT_WIDTH,LEFT,574,INK)
-        y=545
+                f["BodyBold"],19,TEXT_WIDTH,LEFT,574+SHIFT,INK)
+        y=545+SHIFT
         for row in map_entries[index*26:(index+1)*26]:
             title=row["title"]
             while pdfmetrics.stringWidth(title,f["Sans"],7.9)>TEXT_WIDTH-51 and len(title)>15:
@@ -421,29 +423,29 @@ def contents(c, f, entries, slots):
 def chapter(c, f, entry, lines, start, count, fs, lead):
     mono = f["Mono"]
     mono_bold = f["MonoBold"]
-    cap = 535
+    cap = 535+SHIFT
     for segment in range(count):
         page = start+segment
         base_page(c,page,entry["part"].upper(),f)
         if segment == 0:
-            fitting(c,entry["title"],f["BodyBold"],13.0,TEXT_WIDTH,LEFT,583,INK)
+            fitting(c,entry["title"],f["BodyBold"],13.0,TEXT_WIDTH,LEFT,583+SHIFT,INK)
             c.setFillColor(SLATE)
             c.setFont(f["Sans"],7.2)
-            c.drawString(LEFT,563,entry["path"][:79])
+            c.drawString(LEFT,563+SHIFT,entry["path"][:79])
             c.setStrokeColor(ACCENT)
-            c.line(LEFT,550,RIGHT,550)
+            c.line(LEFT,550+SHIFT,RIGHT,550+SHIFT)
             try:
                 c.bookmarkPage(f'chap_{entry["chapter"]}')
                 c.addOutlineEntry(entry["title"][:95], f'chap_{entry["chapter"]}', level=0, closed=True)
             except Exception:
                 pass
         else:
-            fitting(c,entry["title"],f["BodyBold"],10.0,TEXT_WIDTH,LEFT,580,INK)
+            fitting(c,entry["title"],f["BodyBold"],10.0,TEXT_WIDTH,LEFT,580+SHIFT,INK)
             c.setFillColor(SLATE)
             c.setFont(f["Sans"],7.2)
-            c.drawString(LEFT,562,f'CONTINUED  /  SOURCE CHAPTER {entry["chapter"]:03d}')
+            c.drawString(LEFT,562+SHIFT,f'CONTINUED  /  SOURCE CHAPTER {entry["chapter"]:03d}')
             c.setStrokeColor(colors.HexColor("#D5DDDF"))
-            c.line(LEFT,550,RIGHT,550)
+            c.line(LEFT,550+SHIFT,RIGHT,550+SHIFT)
         lo=(segment*len(lines))//count
         hi=((segment+1)*len(lines))//count
         visible=lines[lo:hi]
