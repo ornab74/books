@@ -1,0 +1,530 @@
+[
+  {
+    "kind": "part",
+    "id": "part-01",
+    "title": "Part I \u2014 The problem is a system, not a cipher",
+    "page": 6
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-1",
+    "title": "1. The ledger after the key",
+    "page": 6
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-2",
+    "title": "2. Reading the recording as a research agenda",
+    "page": 9
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-3",
+    "title": "3. The threat surface: separate the failures before combining defenses",
+    "page": 12
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-4",
+    "title": "4. A taxonomy of evidence",
+    "page": 14
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-5",
+    "title": "5. Bitcoin's authority graph",
+    "page": 16
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-6",
+    "title": "6. From a successful demonstration to a reliable release",
+    "page": 18
+  },
+  {
+    "kind": "part",
+    "id": "part-02",
+    "title": "Part II \u2014 Cryptography, entropy and the experimental surface",
+    "page": 20
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-7",
+    "title": "7. The limits of an algorithm swap",
+    "page": 20
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-8",
+    "title": "8. Entropy is an adversary-relative quantity",
+    "page": 23
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-9",
+    "title": "9. Hybrid public-key mechanisms and custody",
+    "page": 25
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-10",
+    "title": "10. Authenticated encryption and the chunked booklet",
+    "page": 27
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-11",
+    "title": "11. Palette compartments: a color with a policy meaning",
+    "page": 30
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-12",
+    "title": "12. The two-signature transcript and replay ledger",
+    "page": 32
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-13",
+    "title": "13. LLMs as bounded proposal engines",
+    "page": 34
+  },
+  {
+    "kind": "part",
+    "id": "part-03",
+    "title": "Part III \u2014 Secure administration and the daily simcaster",
+    "page": 36
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-14",
+    "title": "14. OpenSSH as the transport foundation",
+    "page": 36
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-15",
+    "title": "15. Deploying policy without creating a lockout",
+    "page": 38
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-16",
+    "title": "16. The daily randomizer: policy rather than prediction",
+    "page": 40
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-17",
+    "title": "17. Key rotation as a recoverable transaction",
+    "page": 42
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-18",
+    "title": "18. The proposed Hyperentropy research program",
+    "page": 45
+  },
+  {
+    "kind": "part",
+    "id": "part-04",
+    "title": "Part IV \u2014 NAZA, correlation experiments and authenticated evidence",
+    "page": 47
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-19",
+    "title": "19. The original NAZA system and the integration boundary",
+    "page": 47
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-20",
+    "title": "20. Nonlocality, decoherence and the proposed oracle",
+    "page": 49
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-21",
+    "title": "21. Designing a falsifiable simulation",
+    "page": 51
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-22",
+    "title": "22. Anchoring an experiment without claiming scientific truth",
+    "page": 53
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-23",
+    "title": "23. Reviewers, registries and hybrid certificates",
+    "page": 55
+  },
+  {
+    "kind": "part",
+    "id": "part-05",
+    "title": "Part V \u2014 Building a history-preserving Bitcoin split",
+    "page": 57
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-24",
+    "title": "24. Choosing a chain rather than just a program",
+    "page": 57
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-25",
+    "title": "25. Activation must be enforced everywhere",
+    "page": 60
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-26",
+    "title": "26. Two forms of replay protection",
+    "page": 62
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-27",
+    "title": "27. Source locks and the native branch",
+    "page": 64
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-28",
+    "title": "28. A mesh is not a consensus shortcut",
+    "page": 66
+  },
+  {
+    "kind": "part",
+    "id": "part-06",
+    "title": "Part VI \u2014 Wallets, transaction intent and recovery",
+    "page": 68
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-29",
+    "title": "29. A transaction container is not a transaction",
+    "page": 68
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-30",
+    "title": "30. What a signing interface must show",
+    "page": 70
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-31",
+    "title": "31. The bounded fee-replacement profile",
+    "page": 73
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-32",
+    "title": "32. Owner-opt-in recovery: commit the authority before the loss",
+    "page": 75
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-33",
+    "title": "33. Recovery review and the actual witness",
+    "page": 78
+  },
+  {
+    "kind": "part",
+    "id": "part-07",
+    "title": "Part VII \u2014 Validation and a forward research architecture",
+    "page": 80
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-34",
+    "title": "34. Reading the validation evidence",
+    "page": 80
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-35",
+    "title": "35. Integration without an authority shortcut",
+    "page": 82
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-36",
+    "title": "36. A design agenda for native post-quantum spending",
+    "page": 84
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-37",
+    "title": "37. From private activation to a public proposal",
+    "page": 86
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-38",
+    "title": "38. The research program remains open",
+    "page": 88
+  },
+  {
+    "kind": "part",
+    "id": "part-08",
+    "title": "Part VIII \u2014 Laboratory handbook",
+    "page": 90
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-39",
+    "title": "39. A safe first checkout",
+    "page": 90
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-40",
+    "title": "40. Experiment and mesh exercises",
+    "page": 92
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-41",
+    "title": "41. Transport and booklet exercises",
+    "page": 94
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-42",
+    "title": "42. Rotation and advisory exercises",
+    "page": 96
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-43",
+    "title": "43. Wallet, replacement and recovery exercises",
+    "page": 98
+  },
+  {
+    "kind": "part",
+    "id": "part-09",
+    "title": "Part IX \u2014 Protocols and verification records",
+    "page": 100
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-44",
+    "title": "A. NAZA export and evidence model",
+    "page": 100
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-45",
+    "title": "B. Hybrid advisory certificates",
+    "page": 106
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-46",
+    "title": "C. History-preserving split",
+    "page": 113
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-47",
+    "title": "D. Native split review",
+    "page": 128
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-48",
+    "title": "E. Private PSBT protocol",
+    "page": 137
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-49",
+    "title": "F. Fork-aware signing review",
+    "page": 147
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-50",
+    "title": "G. Independent transaction inspector",
+    "page": 156
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-51",
+    "title": "H. Advisory binding to intent",
+    "page": 163
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-52",
+    "title": "I. Fee replacement protocol",
+    "page": 167
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-53",
+    "title": "J. Fee replacement review",
+    "page": 177
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-54",
+    "title": "K. Independent fee reviewer",
+    "page": 183
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-55",
+    "title": "L. Owner-opt-in recovery protocol",
+    "page": 190
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-56",
+    "title": "M. Recovery source review",
+    "page": 201
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-57",
+    "title": "N. Independent recovery reviewer",
+    "page": 207
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-58",
+    "title": "O. Baseline validation record",
+    "page": 214
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-59",
+    "title": "P. Activation validation record",
+    "page": 220
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-60",
+    "title": "Q. Wallet validation record",
+    "page": 227
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-61",
+    "title": "R. Fee-stage validation record",
+    "page": 236
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-62",
+    "title": "S. Recovery validation record",
+    "page": 245
+  },
+  {
+    "kind": "part",
+    "id": "part-10",
+    "title": "Part X \u2014 Annotated source atlas",
+    "page": 253
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-63",
+    "title": "Atlas 1. The correlation engine",
+    "page": 253
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-64",
+    "title": "Atlas 2. Activation manifest",
+    "page": 261
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-65",
+    "title": "Atlas 3. The NAZA export adapter",
+    "page": 267
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-66",
+    "title": "Atlas 4. Hybrid advisory certificates",
+    "page": 275
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-67",
+    "title": "Atlas 5. The independent PSBT inspector",
+    "page": 288
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-68",
+    "title": "Atlas 6. Intent advisory adapter",
+    "page": 303
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-69",
+    "title": "Atlas 7. Bounded fee comparison",
+    "page": 308
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-70",
+    "title": "Atlas 8. Owner-opt-in recovery inspector",
+    "page": 315
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-71",
+    "title": "Atlas 9. Native private-transport patch",
+    "page": 324
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-72",
+    "title": "Atlas 10. Native history-split patch",
+    "page": 326
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-73",
+    "title": "Atlas 11. Native fork-aware PSBT patch",
+    "page": 352
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-74",
+    "title": "Atlas 12. Native fee-replacement patch",
+    "page": 377
+  },
+  {
+    "kind": "part",
+    "id": "part-11",
+    "title": "Part XI \u2014 Glossary and source guide",
+    "page": 393
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-75",
+    "title": "Glossary of the trust surface",
+    "page": 393
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-76",
+    "title": "Source guide and reading list",
+    "page": 397
+  },
+  {
+    "kind": "chapter",
+    "id": "chapter-77",
+    "title": "The reviewer's final checklist",
+    "page": 400
+  }
+]

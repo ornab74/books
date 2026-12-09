@@ -1,0 +1,135 @@
+[
+  {
+    "title": "A. NAZA export and evidence model",
+    "path": "docs/NAZA_SOURCE_REVIEW.md",
+    "sha256": "199229586d77d792a2ab470414f2578b599f461339c71b7cacffa03a2b82cf99",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/NAZA_SOURCE_REVIEW.md",
+    "word_count": 1284
+  },
+  {
+    "title": "B. Hybrid advisory certificates",
+    "path": "docs/NAZA_CERTIFICATES.md",
+    "sha256": "033bd5735ee67a753522c6bba0da1e0086069e3e0a71c65218bd98fe27eb5d8c",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/NAZA_CERTIFICATES.md",
+    "word_count": 1535
+  },
+  {
+    "title": "C. History-preserving split",
+    "path": "docs/SPLIT_PROTOCOL.md",
+    "sha256": "441130c88ccf42a81b900e9bcd1a199674cf922a4949379b89ccdd2b0b6aa954",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/SPLIT_PROTOCOL.md",
+    "word_count": 3744
+  },
+  {
+    "title": "D. Native split review",
+    "path": "docs/SPLIT_REVIEW.md",
+    "sha256": "dfa15ee892dd07b6f552196626f07fddaf386e93e687ad2bd73ba02525cfb205",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/SPLIT_REVIEW.md",
+    "word_count": 2262
+  },
+  {
+    "title": "E. Private PSBT protocol",
+    "path": "docs/PSBT_PROTOCOL.md",
+    "sha256": "a41dc8a8cc44b13ede53b153a72730f797d947a28d51f15c5b2980ec6b6f9341",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PSBT_PROTOCOL.md",
+    "word_count": 2612
+  },
+  {
+    "title": "F. Fork-aware signing review",
+    "path": "docs/PSBT_REVIEW.md",
+    "sha256": "10e9bd23f2ddb4e7730cdd1c32430e2aa63f7df05b7d8324a412d709192fb32a",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PSBT_REVIEW.md",
+    "word_count": 2295
+  },
+  {
+    "title": "G. Independent transaction inspector",
+    "path": "docs/PSBT_REVIEW_TOOL.md",
+    "sha256": "d43f7a36fe7b1ebb0cdae717ef26f82431791147719f6618e798e83425639c11",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PSBT_REVIEW_TOOL.md",
+    "word_count": 1586
+  },
+  {
+    "title": "H. Advisory binding to intent",
+    "path": "docs/PSBT_ADVISORY.md",
+    "sha256": "4f3d6ad4fd61b5d048c9c7195faf8329a4332017e3f6b5dab3b470384840aac8",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PSBT_ADVISORY.md",
+    "word_count": 817
+  },
+  {
+    "title": "I. Fee replacement protocol",
+    "path": "docs/FEE_PROTOCOL.md",
+    "sha256": "493e35d61585bcbd35d86df8a86f7706544d542aceab29b8db193e703d253fd4",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/FEE_PROTOCOL.md",
+    "word_count": 2505
+  },
+  {
+    "title": "J. Fee replacement review",
+    "path": "docs/FEE_REVIEW.md",
+    "sha256": "5662034283645f782f23d0ba3ba6bef027173ea57dba5ec810847e2aaf8e44a3",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/FEE_REVIEW.md",
+    "word_count": 1553
+  },
+  {
+    "title": "K. Independent fee reviewer",
+    "path": "docs/FEE_REVIEW_TOOL.md",
+    "sha256": "40af3602a6d52ba40775e6c07b9f7fd1505076e371948ab3d41c30dac180d29e",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/FEE_REVIEW_TOOL.md",
+    "word_count": 1638
+  },
+  {
+    "title": "L. Owner-opt-in recovery protocol",
+    "path": "docs/RECOVERY_PROTOCOL.md",
+    "sha256": "c79b683f3d590d63851f24e75da4898f22ff33a9fff400def1042a752c0f3498",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/RECOVERY_PROTOCOL.md",
+    "word_count": 2938
+  },
+  {
+    "title": "M. Recovery source review",
+    "path": "docs/RECOVERY_REVIEW.md",
+    "sha256": "4414e52d81545ca021ece7da3f9868ba66ae0969c0887a2059d4d1e8a953554d",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/RECOVERY_REVIEW.md",
+    "word_count": 1304
+  },
+  {
+    "title": "N. Independent recovery reviewer",
+    "path": "docs/RECOVERY_REVIEW_TOOL.md",
+    "sha256": "cbb83e04800e91137c87d70d5b5b9dd033a50eeadc27dcdbb9576b687e6aff60",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/RECOVERY_REVIEW_TOOL.md",
+    "word_count": 1397
+  },
+  {
+    "title": "O. Baseline validation record",
+    "path": "docs/BASELINE_VALIDATION.md",
+    "sha256": "fc1b9ac693793b85536c83b34c41287ff7bafdbe0b04504b4770dbc946f57ff7",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/BASELINE_VALIDATION.md",
+    "word_count": 1214
+  },
+  {
+    "title": "P. Activation validation record",
+    "path": "docs/PHASE2_VALIDATION.md",
+    "sha256": "7ee83bf50c86d1aead3ef125df1b0e3bd1e54cfa62dad36a0e44508d65ef76fb",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PHASE2_VALIDATION.md",
+    "word_count": 1403
+  },
+  {
+    "title": "Q. Wallet validation record",
+    "path": "docs/PHASE3_VALIDATION.md",
+    "sha256": "6ad98761c4bbf7f8ada2d9da462d49e044a5d6d8c897be1649d3420479c45293",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PHASE3_VALIDATION.md",
+    "word_count": 2223
+  },
+  {
+    "title": "R. Fee-stage validation record",
+    "path": "docs/PHASE4_VALIDATION.md",
+    "sha256": "83e30c2bc28e12cbbc233c6bcb3f5ebb1ab63995c26ad5d66d60712e907e1f9b",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/PHASE4_VALIDATION.md",
+    "word_count": 2281
+  },
+  {
+    "title": "S. Recovery validation record",
+    "path": "docs/VALIDATION.md",
+    "sha256": "5efd0e1d3b078bacbdab09e476dd7f02056750cedee649fec1ba8d156056a629",
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/docs/VALIDATION.md",
+    "word_count": 1642
+  }
+]

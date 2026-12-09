@@ -1,0 +1,67 @@
+@page {
+  size: 6.5in 9.5in;
+  margin: .60in .63in .63in .72in;
+  @top-left { content: "NAZA BITCOIN"; font-family: "Lato", sans-serif; font-size: 7.8pt; font-weight: bold; letter-spacing: .12em; color: #44616a; vertical-align: bottom; padding-bottom: 6pt; border-bottom: .5pt solid #d1dcdf; }
+  @top-right { content: string(chapter); font-family: "Lato", sans-serif; font-size: 7.3pt; color: #44616a; vertical-align: bottom; padding-bottom: 6pt; border-bottom: .5pt solid #d1dcdf; text-align: right; }
+  @bottom-left { content: "RESEARCH EDITION  /  2026"; font-family: "Lato", sans-serif; font-size: 7.5pt; letter-spacing: .11em; color: #6d7b81; padding-top: 7pt; vertical-align: top; border-top: .5pt solid #d1dcdf; }
+  @bottom-right { content: counter(page); font-family: "Lato", sans-serif; font-size: 9pt; font-weight:bold; color: #173e48; padding-top: 6pt; vertical-align: top; border-top: .5pt solid #d1dcdf; }
+}
+@page cover { margin: 0; @top-left {content:none} @top-right{content:none} @bottom-left{content:none} @bottom-right{content:none} }
+@page front { @top-left {content:"NAZA BITCOIN"} @top-right{content:"FRONT MATTER"} }
+html { font-family: "Noto Serif", "Liberation Serif", serif; color: #18282f; font-size: 10.6pt; line-height: 1.40; }
+body { margin: 0; }
+p { margin: 0 0 8.2pt; widows: 3; orphans: 3; }
+a { color: #1c5668; text-decoration: none; overflow-wrap: anywhere; }
+h1,h2,h3,h4,h5,h6 { font-family:"Lato",sans-serif; color:#143f4c; font-weight:bold; line-height:1.17; margin: 16pt 0 8pt; break-after: avoid; }
+h1 { font-size:27pt; letter-spacing:-.035em; margin: 12pt 0 24pt; }
+h2 { font-size:20pt; letter-spacing:-.025em; margin: 0 0 15pt; padding-top: 4pt; string-set:chapter content(text); }
+h3 { font-size:13pt; margin: 17pt 0 7pt; }
+h4 { font-size:11.5pt; margin: 14pt 0 6pt; }
+h5,h6 { font-size:10.2pt; }
+section.part { break-before:page; }
+.part-intro { border-top: 4pt solid #246e7e; padding-top: 14pt; }
+section.chapter { break-before: page; }
+section.chapter h2 { border-top: 2.2pt solid #267181; padding-top: 13pt; }
+strong { font-weight: 700; }
+ul,ol { margin:0 0 9pt; padding-left: 17pt; }
+li { margin-bottom: 3.8pt; }
+li p { margin-bottom: 4pt; }
+blockquote { border-left: 2.7pt solid #c18e3c; background: #f5f3ed; padding: 8pt 11pt; margin: 11pt 0; font-style:italic; }
+blockquote p:last-child {margin-bottom:0;}
+code {font-family:"DejaVu Sans Mono",monospace; font-size:.85em; overflow-wrap:anywhere; color:#214553; }
+pre { font-family:"DejaVu Sans Mono",monospace; font-size:8.25pt; line-height:1.27; white-space:pre-wrap; overflow-wrap:anywhere; background:#f1f5f5; padding:8pt; margin:9pt 0 10pt; border-left:2pt solid #86adb3; }
+pre code { font-size:inherit; color:#263c43; }
+/* Source atlas listings use a print-friendly single-column display. Long lines wrap; no source bytes are changed in the manuscript. */
+.atlas pre { font-size:8.1pt; line-height:1.20; padding:6pt; border-left:.8pt solid #90afb4; background:#f4f7f7; }
+.atlas pre code {font-size:inherit;}
+table { width:100%; border-collapse:collapse; table-layout:fixed; font-family:"Lato",sans-serif; font-size:8.7pt; line-height:1.35; margin:10pt 0 13pt; }
+thead { display:table-header-group; }
+th { background:#174653; color:white; text-align:left; font-weight:bold; padding:6pt 5pt; vertical-align:top; }
+td { padding:5.5pt 5pt; border-bottom:.55pt solid #ccd9da; vertical-align:top; overflow-wrap:anywhere; }
+tr {break-inside:avoid;}
+tbody tr:nth-child(even) {background:#f1f5f5;}
+td code {font-size:7.1pt;}
+figure {margin:15pt 0;break-inside:avoid;}
+figure svg {width:100%;height:auto;}
+figcaption {font-family:"Lato",sans-serif;font-size:9.3pt;color:#42555c;margin-top:5pt;line-height:1.35;}
+.cover {page:cover; height:9.5in; background:#122f3a; color:#edf5f4; padding: .72in .72in; position:relative; break-after:page; }
+.cover h1 {color:#fff; font-size:49pt; letter-spacing:-.055em; line-height:1.03; margin:0 0 16pt; }
+.cover .kicker {font-family:"Lato",sans-serif;font-size:11pt;letter-spacing:.22em;color:#90ced0;margin-bottom:43pt;font-weight:bold;}
+.cover .sub {font-family:"Lato",sans-serif;font-size:17.5pt;line-height:1.3;color:#d1e7e9;margin-bottom:18pt;}
+.cover .meta {position:absolute;bottom:.75in;left:.72in;right:.72in;border-top:1pt solid #649aa4;padding-top:13pt;font-family:"Lato",sans-serif;font-size:10.5pt;line-height:1.6;color:#d5e6e9;}
+.front {page:front;break-before:page;}
+.front h1 {font-size:24pt;}
+.notice {border-top:2pt solid #397b86;padding-top:12pt;}
+.toc {page:front;break-before:page;}
+.toc h1 {font-size:25pt;}
+.toc .toc-part {font-family:"Lato",sans-serif;font-size:11.5pt;font-weight:bold;margin:13pt 0 5pt;color:#174653;break-after:avoid;}
+.toc .toc-entry {font-family:"Lato",sans-serif;font-size:10pt;line-height:1.3;margin:3pt 0 3pt 10pt;break-inside:avoid;}
+.toc a {color:#254852;display:block;}
+.toc a::after {content: leader('.') target-counter(attr(href),page);color:#2b5966;font-weight:bold;}
+.small {font-family:"Lato",sans-serif;font-size:9pt;color:#5b6d74;}
+hr {border:0;border-top:.65pt solid #b9cfd1;margin:15pt 0;}
+/* The cover includes its padding in the fixed trim size. */
+.cover { box-sizing: border-box; }
+/* Compact final review matrix, preserving the full checklist and conclusion. */
+section.chapter:last-child table td { padding: 3pt 5pt; }
+section.chapter:last-child table { margin-bottom: 8pt; }

@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Atlas 1. The correlation engine",
+    "path": "oraclelab.py",
+    "sha256": "4ec282ec825a4c6017e621a90af7c6bde5878321d17f34ecb607911ea8d72d5c",
+    "lines": 371,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/oraclelab.py"
+  },
+  {
+    "title": "Atlas 2. Activation manifest",
+    "path": "split_manifest.py",
+    "sha256": "a46f09ea8060bc05289aae5a551e31fc30e69f312efb16def2b96b1f2367b6f6",
+    "lines": 262,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/split_manifest.py"
+  },
+  {
+    "title": "Atlas 3. The NAZA export adapter",
+    "path": "naza_adapter.py",
+    "sha256": "102d849877db2fa4065db33b020d1dd34d05700d16cba3abb2d7db860924f5b5",
+    "lines": 344,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/naza_adapter.py"
+  },
+  {
+    "title": "Atlas 4. Hybrid advisory certificates",
+    "path": "naza_attest.py",
+    "sha256": "fbaf23bd5f0020c473910180ff87c766375dfc6bc21a2950d3422d9803b0f018",
+    "lines": 571,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/naza_attest.py"
+  },
+  {
+    "title": "Atlas 5. The independent PSBT inspector",
+    "path": "psbt_review.py",
+    "sha256": "197e1d655cea92b0318a02fe815c6f46c2874a545c04a332aeb6c4a2e2e26c3f",
+    "lines": 711,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/psbt_review.py"
+  },
+  {
+    "title": "Atlas 6. Intent advisory adapter",
+    "path": "psbt_advisory.py",
+    "sha256": "110d9e9ba18f3d4551b799f1ba24434f5abfd7053a3f97a7ac890f32b0cba05a",
+    "lines": 168,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/psbt_advisory.py"
+  },
+  {
+    "title": "Atlas 7. Bounded fee comparison",
+    "path": "fee_review.py",
+    "sha256": "c12a8f9d308cb1d077c3ba33d348a64458247f8eee3dce9b337fe35f89ae9297",
+    "lines": 308,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/fee_review.py"
+  },
+  {
+    "title": "Atlas 8. Owner-opt-in recovery inspector",
+    "path": "recovery_policy.py",
+    "sha256": "7b779d88ffc57fa8c616e5d53c962318b6e413ab534a20b63cf1eb1a0f9dc3f9",
+    "lines": 402,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/recovery_policy.py"
+  },
+  {
+    "title": "Atlas 9. Native private-transport patch",
+    "path": "patches/0001-private-regtest-transport.patch",
+    "sha256": "a0228095ff965778ce276d789e51c8423c68235fbe7539fc2674ffdda8802216",
+    "lines": 77,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/patches/0001-private-regtest-transport.patch"
+  },
+  {
+    "title": "Atlas 10. Native history-split patch",
+    "path": "patches/0002-history-split-lab.patch",
+    "sha256": "9c3e3452dfcdcdb130e193ad6b9674cbcfe546227154d8ce54f1ad66b2eccb50",
+    "lines": 1224,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/patches/0002-history-split-lab.patch"
+  },
+  {
+    "title": "Atlas 11. Native fork-aware PSBT patch",
+    "path": "patches/0003-fork-aware-psbt.patch",
+    "sha256": "1afe70623987e15204d0290687a7e0f83a0e591a1e8705e9e55031ad4201c870",
+    "lines": 1096,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/patches/0003-fork-aware-psbt.patch"
+  },
+  {
+    "title": "Atlas 12. Native fee-replacement patch",
+    "path": "patches/0004-private-psbt-fee-replacement.patch",
+    "sha256": "49a677350d09055ec6c610d3422163514e09fc91c2922e62aead54470c96fa0e",
+    "lines": 639,
+    "url": "https://github.com/ornab74/bitcoin/blob/a22dc05892696254e11f26cea24a0c50c28eeec7/contrib/naza/bitcoin-lab/patches/0004-private-psbt-fee-replacement.patch"
+  }
+]
